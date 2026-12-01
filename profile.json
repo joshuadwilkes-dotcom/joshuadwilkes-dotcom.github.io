@@ -26,16 +26,14 @@
     "fit_notes": "Primary fit: manufacturing, process, or NPI engineering, and CAD-to-production. Technical applications is an additional area of practice. Tennessee, open to U.S. remote."
   },
   "ai_and_automation": {
-    "summary": "At Vol Case, uses AI-assisted design and automation to take work from customer files through foam design and into production. Recurring steps are automated so the work stays consistent from job to job.",
+    "summary": "At Vol Case, Joshua integrates AI and automation into day-to-day engineering and operations.",
     "includes": [
-      "AI-assisted design workflows that take customer files through case identification and foam design",
-      "Automated creation of internal production files",
-      "Reusable design and quoting templates, including Onshape FeatureScript automation",
-      "AI-assisted quoting",
-      "Automated background tasks that keep recurring work moving",
-      "Consistency checks and review hand-offs, with a human approving key outputs"
-    ],
-    "human_judgment": "Human judgment is kept where it matters: customer communication, design decisions, and the review and approval of outputs."
+      "Applies AI-assisted workflows to CAD and foam-layout design.",
+      "Generates internal production files from approved designs.",
+      "Maintains reusable design and quoting templates, including Onshape FeatureScript, and uses them in AI-assisted quoting.",
+      "Runs background automation for recurring operational and administrative work.",
+      "Reviews and approves AI-generated output before it is used in customer communication, design decisions, or final deliverables."
+    ]
   },
   "experience": [
     {
@@ -48,7 +46,7 @@
       "responsibilities_and_work": [
         "Receives customer files, identifies the right case, designs the foam, creates the internal production files, and runs the job through production.",
         "Led the company-wide SolidWorks-to-Onshape transition.",
-        "Uses AI-assisted design and automation to keep work consistent, with human review at key decisions."
+        "Applies AI and automation to engineering and operations at Vol Case."
       ]
     },
     {
@@ -102,5 +100,5 @@
       "Unpublished metrics such as quote-time reductions, revenue change, equipment spend, or unit sales"
     ]
   },
-  "summary_expanded": "Joshua Wilkes is a manufacturing, process, and NPI engineer, and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. At Vol Case, he receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. He led the company-wide SolidWorks-to-Onshape transition and uses AI-assisted design and automation so recurring steps stay consistent from job to job, including AI-assisted design workflows from customer files through case identification and foam design, automated creation of internal production files, reusable design and quoting templates including Onshape FeatureScript automation, AI-assisted quoting, automated background tasks that keep recurring work moving, and consistency checks and review hand-offs. Human judgment is kept where it matters: customer communication, design decisions, and the review and approval of outputs.\n\nHe also owns and operates SourceMade, designing and selling physical products, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.\n\nPreviously, he was Production Manager at Penguin Chillers (August 2019–May 2024). He designed and developed a 3D-printed reusable sub-300-micron filter to replace paper filters that clogged too often, along with the cold therapy product line it was used on. The same efficient design remains in production and on sale today, available without extended lead times. He also built a lean assembly line across multiple departments, adjusting each step to each department's capabilities and strengths, so production could scale with demand during a period of rapid growth. During his tenure, as the senior-most of three department managers, the company grew from about 15 to 50 employees. He supervised about 10 people.\n\nEarlier metal fabrication as a welder-fabricator includes Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017–October 2017).\n\nHis strengths include CAD-to-production engineering, new product introduction, lean manufacturing and shop scale-up, multi-project delivery, and product development and commercialization. He is a strong fit for manufacturing, process, NPI, and design engineering roles. Contact: joshuadwilkes@gmail.com and LinkedIn at https://www.linkedin.com/in/joshua-wilkes/."
+  "summary_expanded": "Joshua Wilkes is a manufacturing, process, and NPI engineer, and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. At Vol Case, he receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. He led the company-wide SolidWorks-to-Onshape transition and uses AI and automation in that role. Capabilities are listed in the AI and Automation section of his portfolio.\n\nHe also owns and operates SourceMade, designing and selling physical products, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.\n\nPreviously, he was Production Manager at Penguin Chillers (August 2019–May 2024). He designed and developed a 3D-printed reusable sub-300-micron filter to replace paper filters that clogged too often, along with the cold therapy product line it was used on. The same efficient design remains in production and on sale today, available without extended lead times. He also built a lean assembly line across multiple departments, adjusting each step to each department's capabilities and strengths, so production could scale with demand during a period of rapid growth. During his tenure, as the senior-most of three department managers, the company grew from about 15 to 50 employees. He supervised about 10 people.\n\nEarlier metal fabrication as a welder-fabricator includes Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017–October 2017).\n\nHis strengths include CAD-to-production engineering, new product introduction, lean manufacturing and shop scale-up, multi-project delivery, and product development and commercialization. He is a strong fit for manufacturing, process, NPI, and design engineering roles. Contact: joshuadwilkes@gmail.com and LinkedIn at https://www.linkedin.com/in/joshua-wilkes/."
 }
