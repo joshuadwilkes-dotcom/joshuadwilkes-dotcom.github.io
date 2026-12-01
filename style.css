@@ -1149,6 +1149,8 @@ main {
 
 .product-marquee-set {
   display: flex;
+  flex: 0 0 auto;
+  width: max-content;
   height: 100%;
   margin: 0;
   padding: 0;
@@ -1158,6 +1160,7 @@ main {
 .product-marquee-set li {
   flex: 0 0 auto;
   height: 100%;
+  aspect-ratio: var(--ar);
   margin: 0 0.35rem 0 0;
   padding: 0;
 }
@@ -1165,8 +1168,9 @@ main {
 .product-marquee-set img {
   display: block;
   height: 100%;
-  width: auto;
+  width: 100%;
   max-width: none;
+  object-fit: cover;
 }
 
 .marquee-toggle {
