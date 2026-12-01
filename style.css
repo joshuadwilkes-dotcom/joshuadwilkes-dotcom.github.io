@@ -962,21 +962,27 @@ main {
   object-position: center 20%;
 }
 
-/* Crate portrait: show the full crate, not a face-centered crop. Scoped so SourceSteer is unchanged. */
+/* Crate portrait: show the full crate at a moderate size, aligned with the neighbouring card. */
+.product-photo.crate-portrait {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 .product-photo.crate-portrait img {
   object-fit: contain;
-  object-position: center bottom;
+  object-position: center;
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 36rem;
+  max-height: 18rem;
   margin-inline: auto;
   background: transparent;
 }
 
 @media (max-width: 720px) {
   .product-photo.crate-portrait img {
-    max-height: 28rem;
+    max-height: 16rem;
   }
 }
 
