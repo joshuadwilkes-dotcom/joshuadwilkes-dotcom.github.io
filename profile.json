@@ -1,6 +1,6 @@
 {
   "name": "Joshua Wilkes",
-  "headline": "Manufacturing, process, and NPI engineer specializing in CAD-to-production. Technical applications and customer support as an additional lane.",
+  "headline": "Manufacturing, process, and NPI engineer specializing in CAD-to-production. Technical applications and customer support as an additional area of practice.",
   "location": "Tennessee, open to U.S. remote",
   "emails": [
     "joshuadwilkes@gmail.com",
@@ -11,11 +11,11 @@
   "summary": "Lead Design Engineer at Vol Case & Container (February 2025\u2013present). Owner and Operator of SourceMade LLC (April 2024\u2013present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019\u2013May 2024). Earlier work was metal fabrication as a welder-fabricator at Laser Precise Inc. (2018\u20132019), Sailabration Houseboats (November 2017\u2013April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017\u2013October 2017).",
   "strengths_and_best_fit_roles": {
     "strengths": [
-      "CAD-to-production: drawings, parts, or scans into vendor and shop-floor packets; led Vol Case's SolidWorks-to-Onshape transition.",
-      "New product introduction: designed, tested, and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line to produce it.",
-      "Scaling a shop: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people while the company grew from about 15 to 50 employees in under six months.",
-      "Concurrent technical work: manages 5 to 15 projects at a time for clients that include multi-billion-dollar companies (names omitted); built automation tools, then AI tools, for consistency, quality, and speed.",
-      "Building and selling products: owns and runs SourceMade, including a storage crate and a steering kit developed as an adaptation to the market."
+      "CAD-to-Production Engineering: converts drawings, parts, or scans into vendor and shop-floor production packets; led Vol Case's SolidWorks-to-Onshape transition.",
+      "New Product Introduction: designed, tested, and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line required for repeatable production.",
+      "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people during a period in which the company grew from about 15 to 50 employees in under six months.",
+      "Multi-Project Program Delivery: manages 5 to 15 concurrent client projects for companies that include multi-billion-dollar organizations (names omitted), supported by automation and AI tools that raise consistency, quality, and speed.",
+      "Product Development and Commercialization: owns and operates SourceMade, including a storage crate and SourceSteer, a foot-controlled steering system. The kayak market had a gap for foot-controlled steering; a refined DIY solution became a commercially successful product in that market, delivering a high-quality, reliable system at around half the cost of competing products."
     ],
     "best_fit_roles": [
       "Manufacturing, process, or NPI engineer (primary)",
@@ -23,7 +23,7 @@
       "Hardware NPI, product or program management, or physical-product technical program management",
       "Technical applications or customer-support roles when the work is adoption, training, and technical support"
     ],
-    "fit_notes": "Lead with manufacturing/process/NPI and CAD-to-production. Technical applications is an additional lane. Remote-first; Tennessee, open to U.S. remote."
+    "fit_notes": "Primary fit: manufacturing, process, or NPI engineering, and CAD-to-production. Technical applications is an additional area of practice. Tennessee, open to U.S. remote."
   },
   "experience": [
     {
@@ -49,8 +49,8 @@
       "title": "Owner and Operator",
       "dates": "April 2024\u2013present",
       "location": "Knoxville, Tennessee",
-      "status": "side business, still running",
-      "summary": "Owns and runs SourceMade, taking physical products from design through production and sale."
+      "status": "ongoing, concurrent with primary employment",
+      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a storage crate and SourceSteer, a foot-controlled steering system developed after a gap in the kayak market for foot-controlled steering; a refined DIY solution became a commercially successful product, delivering a high-quality, reliable system at around half the cost of competing products."
     },
     {
       "employer": "Penguin Chillers",
