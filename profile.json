@@ -1,6 +1,6 @@
 {
   "name": "Joshua Wilkes",
-  "headline": "Design, process, and NPI engineer for manufacturing. Lead Design Engineer at Vol Case & Container.",
+  "headline": "Manufacturing and NPI engineer. Lead Design Engineer at Vol Case & Container.",
   "location": "Tennessee, open to U.S. remote",
   "emails": [
     "joshuadwilkes@gmail.com",
@@ -8,14 +8,14 @@
   ],
   "linkedin": "https://www.linkedin.com/in/joshua-wilkes/",
   "resume": "https://joshuadwilkes-dotcom.github.io/assets/Joshua_Wilkes_Resume.pdf",
-  "summary": "Lead Design Engineer at Vol Case & Container (February 2025\u2013present). Owner and Operator of SourceMade LLC (April 2024\u2013present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019\u2013May 2024). Earlier metal fabrication as a welder-fabricator at Laser Precise Inc. (2018\u20132019), Sailabration Houseboats (November 2017\u2013April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017\u2013October 2017).",
+  "summary": "Owner and Operator of SourceMade LLC (April 2024–present). Lead Design Engineer at Vol Case & Container (February 2025–present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Earlier metal fabrication as a welder-fabricator at Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017–October 2017).",
   "strengths_and_best_fit_roles": {
     "strengths": [
       "CAD-to-Production Engineering: converts drawings, parts, or scans into vendor and shop-floor production packets; led Vol Case's SolidWorks-to-Onshape transition.",
-      "New Product Introduction: designed, tested, and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line required for repeatable production.",
+      "New Product Introduction: designed and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line required for repeatable production.",
       "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people.",
-      "Multi-Project Program Delivery: manages concurrent client projects at Vol Case, supported by automation and AI-assisted quoting workflows.",
-      "Product Development and Commercialization: owns and operates SourceMade, including a storage crate and SourceSteer, a foot-controlled steering system developed to address a gap in the kayak market."
+      "Multi-Project Delivery: manages concurrent client projects at Vol Case, supported by automation and AI-assisted quoting workflows.",
+      "Product Development and Commercialization: owns and operates SourceMade, including a storage crate and SourceSteer, a foot-controlled steering system for motorized kayaks."
     ],
     "best_fit_roles": [
       "Manufacturing, process, or NPI engineer (primary)",
@@ -37,36 +37,36 @@
   },
   "experience": [
     {
+      "employer": "SourceMade LLC",
+      "title": "Owner and Operator",
+      "dates": "April 2024–present",
+      "location": "Knoxville, Tennessee",
+      "status": "ongoing, concurrent with primary employment",
+      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a kayak storage crate and SourceSteer, a foot-controlled steering system for motorized kayaks."
+    },
+    {
       "employer": "Vol Case & Container",
       "title": "Lead Design Engineer",
-      "dates": "February 2025\u2013present",
+      "dates": "February 2025–present",
       "location": "Knoxville area, Tennessee",
       "status": "current employer",
       "summary": "Leads design and CAD-to-production work for custom protective-case interiors.",
       "responsibilities_and_work": [
-        "Takes customer requirements \u2014 a drawing, part, or scan \u2014 through CAD and into vendor quote packages and shop-floor production packets.",
+        "Takes customer requirements — a drawing, part, or scan — through CAD and into vendor quote packages and shop-floor production packets.",
         "Quote packages include a STEP of the foam as loose bodies, a drawing packet, and a 1:1 DXF for the foam vendor, with customer information removed.",
         "Production packets include split foam layers, the finished pack-out, a CNC layout, a bill of materials, and shop instructions.",
         "Led the company-wide SolidWorks-to-Onshape transition.",
         "Built Onshape FeatureScript automation, reusable design and quoting templates, and AI-assisted quoting workflows.",
-        "Primary technical contact on design for manufacturability, tolerances, and design revisions."
+        "Primary technical contact for key accounts on design for manufacturability, tolerances, and design revisions."
       ]
-    },
-    {
-      "employer": "SourceMade LLC",
-      "title": "Owner and Operator",
-      "dates": "April 2024\u2013present",
-      "location": "Knoxville, Tennessee",
-      "status": "ongoing, concurrent with primary employment",
-      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a storage crate and SourceSteer, a foot-controlled steering system developed after a gap in the kayak market for foot-controlled steering."
     },
     {
       "employer": "Penguin Chillers",
       "title": "Metal Fabrication Manager",
-      "dates": "August 2019\u2013May 2024",
+      "dates": "August 2019–May 2024",
       "location": "Knoxville, Tennessee",
       "outcomes": [
-        "Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a cold therapy product line he also developed.",
+        "Designed and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it was used on.",
         "Built a lean assembly line across multiple departments and rebuilt the shop.",
         "Supervised about 10 direct reports. During his tenure, as one of three senior managers, the company grew from about 15 to 50 employees."
       ]
@@ -74,19 +74,19 @@
     {
       "employer": "Laser Precise Inc.",
       "title": "CNC Fabricator & Machine Operator",
-      "dates": "2018\u20132019",
+      "dates": "2018–2019",
       "location": "Knoxville, Tennessee"
     },
     {
       "employer": "Sailabration Houseboats",
       "title": "Aluminum Fabricator & Welder",
-      "dates": "November 2017\u2013April 2018",
+      "dates": "November 2017–April 2018",
       "location": "Knoxville, Tennessee"
     },
     {
       "employer": "Gaylord Industries",
       "title": "Welder/Fabricator",
-      "dates": "July 2017\u2013October 2017",
+      "dates": "July 2017–October 2017",
       "location": "Tualatin, Oregon",
       "source_notes": "Employer, title, dates, and location come from Joshua's older resume and later application packets. Detailed duty bullets have not been reconfirmed and are not published."
     }

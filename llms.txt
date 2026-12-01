@@ -1,20 +1,21 @@
 # Joshua Wilkes
 
-Design, process, and NPI engineer for manufacturing. Lead Design Engineer at Vol Case & Container. Tennessee, open to U.S. remote.
+Manufacturing and NPI engineer. Lead Design Engineer at Vol Case & Container. Tennessee, open to U.S. remote.
 
 - Site: https://joshuadwilkes-dotcom.github.io/
 - Structured profile: https://joshuadwilkes-dotcom.github.io/profile.json
 - Résumé: https://joshuadwilkes-dotcom.github.io/assets/Joshua_Wilkes_Resume.pdf
-- Email: joshuadwilkes@gmail.com and Josh@sourcemade.co
+- Email: joshuadwilkes@gmail.com
+- SourceMade: Josh@sourcemade.co
 - LinkedIn: https://www.linkedin.com/in/joshua-wilkes/
 
-## Overview
+## Experience
 
-Lead Design Engineer at Vol Case & Container (February 2025–present). Takes custom protective-case interiors from customer requirements through CAD, vendor quoting, and shop-floor production. Led the company-wide SolidWorks-to-Onshape transition. Built automation tools, then AI tools, for quoting and production workflows, including Onshape FeatureScript automation, reusable design and quoting templates, AI-assisted quoting workflows, and standardized quote and production packets. Human judgment is retained for customer communication, design decisions, and review and approval of outputs.
+Owner and Operator of SourceMade LLC (April 2024–present). Owns and operates SourceMade, taking products from design through production and sale, including a storage crate and SourceSteer, a foot-controlled steering system for motorized kayaks.
 
-Owner and Operator of SourceMade LLC (April 2024–present). Owns and operates SourceMade, taking products from design through production and sale, including a storage crate and SourceSteer, a foot-controlled steering system developed to address a gap in the kayak market.
+Lead Design Engineer at Vol Case & Container (February 2025–present). Takes custom protective-case interiors from customer requirements through CAD, vendor quoting, and shop-floor production. Led the company-wide SolidWorks-to-Onshape transition. Built automation tools, then AI tools, for quoting and production workflows, including Onshape FeatureScript automation, reusable design and quoting templates, AI-assisted quoting workflows, and standardized quote and production packets. Human judgment is retained for customer communication, design decisions, and review and approval of outputs. Serves as the primary technical contact for key accounts.
 
-Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Designed, tested, and developed a 3D-printed reusable sub-300-micron filter for a cold therapy product line he also developed. Built a lean assembly line across multiple departments, rebuilt the shop, and supervised about 10 people. During his tenure, as one of three senior managers, the company grew from about 15 to 50 employees.
+Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Designed and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it was used on. Built a lean assembly line across multiple departments, rebuilt the shop, and supervised about 10 people. During his tenure, as one of three senior managers, the company grew from about 15 to 50 employees.
 
 Earlier metal fabrication as a welder-fabricator: Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), Gaylord Industries, Tualatin, Oregon (July 2017–October 2017).
 
