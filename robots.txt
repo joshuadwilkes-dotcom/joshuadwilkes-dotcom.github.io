@@ -55,5 +55,4 @@ Allow: /
 User-agent: YouBot
 Allow: /
 
-# Replace YOUR-CANONICAL-DOMAIN with the live origin after hosting.
-Sitemap: https://YOUR-CANONICAL-DOMAIN/sitemap.xml
+Sitemap: https://joshuadwilkes-dotcom.github.io/sitemap.xml
