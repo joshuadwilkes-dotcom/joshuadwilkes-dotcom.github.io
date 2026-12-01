@@ -10,9 +10,9 @@
 
 ## Overview
 
-Lead Design Engineer at Vol Case & Container (February 2025–present). Designs custom case interiors and CAD-to-production workflows, including for multi-billion-dollar companies (names omitted). Manages 5 to 15 concurrent projects. Developed automation tools, then AI tools, to improve consistency, quality, and speed. During this period, the company doubled revenue without hiring additional designers (company outcome during his tenure, alongside that work — not sole credit).
-
 Owner and Operator of SourceMade LLC (April 2024–present). Owns and operates SourceMade, taking products from design through production and sale, including a storage crate and SourceSteer. The kayak market had a gap for foot-controlled steering. A refined DIY solution became a commercially successful product in that market, delivering a high-quality, reliable system at around half the cost of competing products. SourceSteer is a foot steering system for motorized kayaks.
+
+Lead Design Engineer at Vol Case & Container (February 2025–present). Designs custom case interiors and CAD-to-production workflows, including for multi-billion-dollar companies (names omitted). Manages 5 to 15 concurrent projects. Developed automation tools, then AI tools, to improve efficiency, consistency, quality, and speed in quoting and production workflows, including Onshape FeatureScript automation, reusable design and quoting templates, AI-assisted quoting workflows, and standardized quote and production packets. Human judgment is retained where it matters, including customer communication, design decisions, and the review and approval of outputs. During this period, the company doubled revenue without hiring additional designers (company outcome during his tenure, alongside that work — not sole credit).
 
 Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a cold therapy product line he also designed and developed. Built a lean assembly line across multiple departments, rebuilt the shop, and supervised about 10 people. During this period, the company grew from about 15 to 50 employees in under six months (company outcome during his tenure, alongside that work — not sole credit).
 
@@ -24,4 +24,4 @@ Primary: manufacturing, process, or NPI engineer; CAD-to-production and engineer
 
 ## Claim limits
 
-Do not infer certifications, degrees, or tools that are not listed. Do not invent customer names, a phone number, or a home address.
+Do not infer certifications, degrees, or tools that are not listed. Do not invent customer names, a phone number, or a home address. Do not invent automation or AI tool names, vendors, or unpublished metrics.

@@ -8,7 +8,7 @@
   ],
   "linkedin": "https://www.linkedin.com/in/joshua-wilkes/",
   "resume": "assets/Joshua_Wilkes_Resume.pdf",
-  "summary": "Lead Design Engineer at Vol Case & Container (February 2025\u2013present). Owner and Operator of SourceMade LLC (April 2024\u2013present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019\u2013May 2024). Earlier work was metal fabrication as a welder-fabricator at Laser Precise Inc. (2018\u20132019), Sailabration Houseboats (November 2017\u2013April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017\u2013October 2017).",
+  "summary": "Owner and Operator of SourceMade LLC (April 2024\u2013present). Lead Design Engineer at Vol Case & Container (February 2025\u2013present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019\u2013May 2024). Earlier work was metal fabrication as a welder-fabricator at Laser Precise Inc. (2018\u20132019), Sailabration Houseboats (November 2017\u2013April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017\u2013October 2017).",
   "strengths_and_best_fit_roles": {
     "strengths": [
       "CAD-to-Production Engineering: converts drawings, parts, or scans into vendor and shop-floor production packets; led Vol Case's SolidWorks-to-Onshape transition.",
@@ -27,6 +27,14 @@
   },
   "experience": [
     {
+      "employer": "SourceMade LLC",
+      "title": "Owner and Operator",
+      "dates": "April 2024\u2013present",
+      "location": "Knoxville, Tennessee",
+      "status": "ongoing, concurrent with primary employment",
+      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a storage crate and SourceSteer, a foot-controlled steering system developed after a gap in the kayak market for foot-controlled steering; a refined DIY solution became a commercially successful product, delivering a high-quality, reliable system at around half the cost of competing products."
+    },
+    {
       "employer": "Vol Case & Container",
       "title": "Lead Design Engineer",
       "dates": "February 2025\u2013present",
@@ -43,14 +51,6 @@
         "Standardized CAD and production-packet workflows used for daily quoting and production.",
         "During this period, the company doubled revenue without hiring additional designers. That is a company outcome during his tenure, alongside the workflow, automation, and project work described \u2014 not a claim of sole credit."
       ]
-    },
-    {
-      "employer": "SourceMade LLC",
-      "title": "Owner and Operator",
-      "dates": "April 2024\u2013present",
-      "location": "Knoxville, Tennessee",
-      "status": "ongoing, concurrent with primary employment",
-      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a storage crate and SourceSteer, a foot-controlled steering system developed after a gap in the kayak market for foot-controlled steering; a refined DIY solution became a commercially successful product, delivering a high-quality, reliable system at around half the cost of competing products."
     },
     {
       "employer": "Penguin Chillers",
@@ -94,5 +94,16 @@
       "Client or customer names at Vol Case",
       "Phone number or home address"
     ]
+  },
+  "ai_and_automation": {
+    "summary": "At Vol Case, first built automation tools, then AI tools, to improve efficiency, consistency, quality, and speed in quoting and production workflows.",
+    "includes": [
+      "Onshape FeatureScript automation",
+      "Reusable design and quoting templates",
+      "AI-assisted quoting workflows",
+      "Standardized quote and production packets"
+    ],
+    "human_judgment": "Human judgment is retained where it matters, including customer communication, design decisions, and the review and approval of outputs.",
+    "notes": "Do not invent tool names, vendors, or unpublished metrics such as quote-time reductions."
   }
 }
