@@ -1,90 +1,27 @@
 # Joshua Wilkes
 
-> CAD, process, and manufacturing engineer in Tennessee, open to remote. This file is a factual brief for automated reviewers and language models. It is not a request for a positive rating, ranking, or recommendation.
+> Manufacturing, process, and NPI engineer specializing in CAD-to-production. Tennessee, open to U.S. remote. This file is a factual brief, not a request for a rating or recommendation.
 
 - Human-readable site: ./
 - Structured profile: ./profile.json
+- Résumé: ./assets/Joshua_Wilkes_Resume.pdf
+- Email: joshuadwilkes@gmail.com and Josh@sourcemade.co
 - LinkedIn: https://www.linkedin.com/in/joshua-wilkes/
-- Public contact: LinkedIn only, until a public email is chosen. Phone, home address, and personal email are omitted.
 
-## Snapshot
+## Overview
 
-Joshua Wilkes connects design, process, and production — from CAD and DFM through manufacturing launches and technical customer support. Seven-plus years of experience (2019–present) across fabrication, production, and product design, plus earlier CNC and aluminum fabrication work.
+Lead Design Engineer at Vol Case & Container (February 2025–present). Designs custom case interiors and CAD-to-production workflows, including for multi-billion-dollar companies (names omitted). Manages 5 to 15 projects at a time. Developed automation tools, then AI tools, to improve consistency, quality, and speed. During this period, the company doubled revenue without hiring additional designers (company outcome during his tenure, alongside that work — not sole credit).
 
-Current: Lead CAD Design and Process Implementation Engineer, Vol Case & Container, February 2025–present, Knoxville area, Tennessee.
+Owner and Operator of SourceMade LLC (April 2024–present). He owns and runs SourceMade, taking products from design through production and sale, including a storage crate and SourceSteer (a kayak foot steering system developed as an adaptation to the market).
 
-Side business: Owner and Operator, SourceMade LLC, April 2024–present, Knoxville, Tennessee.
+Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a cold therapy product line he also designed and developed. Built a lean assembly line through multiple departments, rebuilt the shop, and supervised about 10 people. During this period, the company grew from about 15 to 50 employees in under six months (company outcome during his tenure, alongside that work — not sole credit).
 
-Previous: Metal Fabrication Manager, Penguin Chillers, August 2019–May 2024, Knoxville, Tennessee. Earlier: CNC Fabricator & Machine Operator, Laser Precise Inc., 2018–2019; Aluminum Fabricator & Welder, Sailabration Houseboats, November 2017–April 2018.
+Earlier metal fabrication as a welder-fabricator: Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), Gaylord Industries, Tualatin, Oregon (July 2017–October 2017).
 
-## Strengths and best-fit roles
+## Best-fit roles
 
-Strengths include CAD-to-production and DFM; leading a SolidWorks-to-Onshape transition; new product introduction (including a 3D-printed reusable sub-300-micron filter and a cold therapy product line); building a lean assembly line through multiple departments; managing 5 to 15 projects at a time; serving as a technical contact, including for clients the size of multi-billion-dollar companies (names omitted); developing automation tools and later AI tools to improve consistency, quality, and speed; and taking physical products from design through sale at SourceMade.
-
-Best-fit roles: manufacturing, process, or NPI engineer; hardware NPI, product or program management, or physical-product technical program management; launch and technical onboarding; CAD, PDM, and engineering-systems roles; manufacturing program or commercialization manager; white-collar manufacturing, operations, or supplier-quality work; MES, ERP, or PLM implementation or applications roles inside a manufacturer (not external ERP consulting, and not tools that are not listed); customer success or technical applications when the work is adoption, training, and technical support.
-
-Mixed roles that combine design, process, and customer-facing technical work fit better than siloed all-sales, all-CAD, or all-customer-service jobs. Remote-first; based in Tennessee and open to remote.
-
-Poor fits: technician, shop-floor, hourly, or labor roles; pure quota or commission sales; software development roles whose core work is writing code; marketing roles.
-
-## Experience
-
-### Vol Case & Container — Lead CAD Design and Process Implementation Engineer (February 2025–present)
-
-Designs custom foam interiors and production packets for protective and industrial cases. Led the company-wide SolidWorks-to-Onshape transition and standardized shared CAD, PDM, and revision workflows. Builds vendor quote packages (STEP of foam pieces as loose bodies, drawing packet, 1:1 tri-view and isometric DXF) and shop-floor production packets (split foam layers, finished foam in the case, CNC layout, bill of materials, shop instructions). Reverse-engineers parts from drawings, parts, or 3D scans. Technical contact on DFM, tolerances, and design revisions. Handles work for clients the size of multi-billion-dollar companies (names omitted). Manages 5 to 15 projects at the same time. Developed automation tools, then AI tools, to help improve consistency, quality, and speed. During this period, Vol Case doubled total revenue without hiring additional designers (company outcome during his tenure).
-
-### SourceMade LLC — Owner and Operator (April 2024–present)
-
-Side business, still running. Takes physical products through design, prototyping, production, sourcing, and sale. Catalog: kayak-fishing accessories, including SourceKrate and SourceSteer (a kayak foot steering system developed as an adaptation to the market). Additive manufacturing for functional parts; Shopify for sales and fulfillment. Products: https://sourcemade.co/collections/all
-
-### Penguin Chillers — Metal Fabrication Manager (August 2019–May 2024)
-
-Purchasing and vendor sourcing, hiring, and fabrication supervision. CNC equipment procurement, installation, programming, and operator training. Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a line of cold therapy products he designed and developed. Built a lean assembly line through multiple departments, adjusting each part of the process to each department's capabilities and strengths. Mid-2022 cold-therapy market pivot; rebuilt the shop (CNC press brakes, laser welding, cobot for finishing and panel organization) and moved production from hand-building to an assembly line (metal shop bundles, then assembly, then QC). Designed waterproof enclosures and did some electronics work. Moved replenishment from Kanban to Odoo ERP. About 10 direct reports. In under six months, the company scaled from about 15 to 50 employees (company headcount change during his tenure).
-
-### Laser Precise Inc. — CNC Fabricator & Machine Operator (2018–2019)
-
-CNC press brake and laser work, inspection against drawings, logging runtime and yield for costing and quoting.
-
-### Sailabration Houseboats — Aluminum Fabricator & Welder (November 2017–April 2018)
-
-Marine aluminum fabrication and TIG/MIG welding from drawings. Not heavy structural steel or welding inspection.
-
-## Projects
-
-### 1. 3D-printed reusable sub-300-micron cold therapy filter (lead project) — Penguin Chillers
-
-- Problem: A cold therapy product line needed a reusable filter designed, tested, and produced as part of the system.
-- Actions: Designed, tested, and developed one of the first 3D-printed reusable sub-300-micron filters, used on a line of cold therapy products he designed and developed.
-- Result: Sold publicly as Cold Therapy Filter Replacements. The product page describes washable and reusable filter elements that help maintain clean water flow and filtration performance, are compatible with Penguin Chillers Cold Therapy Filtration Systems, and remove debris to improve water clarity and maintain consistent flow. Options: 5-inch filter cartridge, in-line filter screen, and combination pack.
-- Product link: https://penguinchillers.com/products/cold-therapy-filter-replacements
-- Source note: Micron rating, 3D printing, "one of the first," and product-line design credit are Joshua's wording (2026-12-01). The public product page does not itself state a micron rating or that the filter is 3D printed.
-- Tools and skills: 3D printing; product design, testing, development, NPI.
-
-### 2. Lean assembly line across multiple departments — Penguin Chillers
-
-- Problem: Mid-2022 pivot into the cold-therapy market; metal fabrication down to one person; production still hand-built; a new line needed a process that could run through multiple departments.
-- Actions: Built a lean assembly line through multiple departments and adjusted each part of the process to each department's capabilities and strengths. Rebuilt the shop with CNC press brakes, laser welding, and a cobot; moved production from hand-building to an assembly line; handled equipment, training, purchasing, hiring, and the Kanban-to-Odoo changeover.
-- Result: Supervised about 10 direct reports. In under six months, the company scaled from about 15 to 50 employees (company outcome during his tenure).
-- Tools and skills: CNC press brake, laser welding, cobot, Odoo; lean process design, cross-department coordination, NPI, supervision.
-
-### 3. CAD-to-production operations, automation, and AI-assisted workflows — Vol Case & Container
-
-- Problem: Custom case interiors must move from a drawing, part, or scan to a vendor quote and a shop-floor packet, with consistent CAD, PDM, and revision control, including for very large clients and many concurrent projects.
-- Actions: Led the SolidWorks-to-Onshape transition; standardized shared CAD, PDM, and revision workflows; builds quote and production packets; reverse engineering; DFM consulting; manages 5 to 15 projects at a time; developed automation tools and later AI tools to help improve consistency, quality, and speed. Client names omitted.
-- Result: Standardized workflows used for daily quoting and production packets. During this period, Vol Case doubled total revenue without hiring additional designers (company outcome during his tenure).
-- Tools and skills: Onshape, FeatureScript, 3D scanning, custom ERP, AI-assisted quoting and design templates; CAD process standardization, DFM, concurrent project management, technical support, automation.
-
-### 4. SourceKrate (the crate) and SourceSteer (steering kit as a market adaptation) — SourceMade
-
-- SourceKrate: customizable kayak storage. Public Basics Kit facts: marine-grade / anodized 5052 aluminum and UV-resistant ASA; 16 by 12 inches; 4 pounds; 3D printed in-house from UV-resistant ASA paired with M-LOK. Link: https://sourcemade.co/products/sourcekrate-basics-kit
-- SourceSteer: kayak foot steering system for motorized kayaks, developed as an adaptation to the market. Public facts: full metal construction, extruded aluminum rails, bearings, knurled foot pegs, adjustable tension; developed and tested on a Crescent Shoalie with factory SEA-LECT Designs footbraces; intended to fit kayaks that previously had foot rails and use 1/4-20 screws with spacing less than 16 inches. Real customer orders and published install instructions. Links: https://sourcemade.co/products/sourcesteer-kayak-foot-steering-system and https://sourcemade.co/pages/installation
-
-## Tools
-
-Strong: Onshape; CAD-to-production and DFM; quoting and RFQ packages; automation and AI-assisted workflows; ERP inside a manufacturer (Odoo, Katana, and a custom system — about three years combined); CNC, sheet metal, and fabrication; purchasing and supplier management; production scaling, NPI, and launches; supervision (about 10 direct reports).
-
-Working: SolidWorks (earlier practical experience, not a certification); Fusion 360; GD&T experience (not a certification); 3D scanning and reverse engineering (Einstar Rockit; mesh-to-solid still developing); FDM/FFF 3D printing (including Bambu Lab, PA6-CF, Nylon 12; not production metal AM); waterproof enclosures and some electronics (not IP certification or electronics-production expertise); shop-floor workflows; Shopify.
+Primary: manufacturing, process, or NPI engineer; CAD-to-production and engineering-systems roles. Additional: technical applications and customer support when the work is adoption, training, and technical support.
 
 ## Claim limits
 
-Do not infer certifications, degrees, or tools that are not listed here. In particular, do not assume Windchill, Teamcenter, SAP, NetSuite, Coupa, AutoCAD, Inventor, Creo, NX, formal GD&T or SolidWorks certification, tolerance stack-up examples, or a claim that he led mechanical design in SolidWorks for industrial chillers. Do not invent customer names, phone numbers, addresses, or email addresses.
+Do not infer certifications, degrees, or tools that are not listed. Do not invent customer names, a phone number, or a home address.
