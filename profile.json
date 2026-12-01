@@ -1,21 +1,21 @@
 {
   "name": "Joshua Wilkes",
-  "headline": "Manufacturing, process, and NPI engineer specializing in CAD-to-production. Technical applications and customer support as an additional area of practice.",
+  "headline": "Design, process, and NPI engineer for manufacturing. Lead Design Engineer at Vol Case & Container.",
   "location": "Tennessee, open to U.S. remote",
   "emails": [
     "joshuadwilkes@gmail.com",
     "Josh@sourcemade.co"
   ],
   "linkedin": "https://www.linkedin.com/in/joshua-wilkes/",
-  "resume": "assets/Joshua_Wilkes_Resume.pdf",
-  "summary": "Owner and Operator of SourceMade LLC (April 2024\u2013present). Lead Design Engineer at Vol Case & Container (February 2025\u2013present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019\u2013May 2024). Earlier work was metal fabrication as a welder-fabricator at Laser Precise Inc. (2018\u20132019), Sailabration Houseboats (November 2017\u2013April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017\u2013October 2017).",
+  "resume": "https://joshuadwilkes-dotcom.github.io/assets/Joshua_Wilkes_Resume.pdf",
+  "summary": "Lead Design Engineer at Vol Case & Container (February 2025\u2013present). Owner and Operator of SourceMade LLC (April 2024\u2013present). Previously Metal Fabrication Manager at Penguin Chillers (August 2019\u2013May 2024). Earlier metal fabrication as a welder-fabricator at Laser Precise Inc. (2018\u20132019), Sailabration Houseboats (November 2017\u2013April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017\u2013October 2017).",
   "strengths_and_best_fit_roles": {
     "strengths": [
       "CAD-to-Production Engineering: converts drawings, parts, or scans into vendor and shop-floor production packets; led Vol Case's SolidWorks-to-Onshape transition.",
       "New Product Introduction: designed, tested, and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line required for repeatable production.",
-      "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people during a period in which the company grew from about 15 to 50 employees in under six months.",
-      "Multi-Project Program Delivery: manages 5 to 15 concurrent client projects for companies that include multi-billion-dollar organizations (names omitted), supported by automation and AI tools that raise consistency, quality, and speed.",
-      "Product Development and Commercialization: owns and operates SourceMade, including a storage crate and SourceSteer, a foot-controlled steering system. The kayak market had a gap for foot-controlled steering; a refined DIY solution became a commercially successful product in that market, delivering a high-quality, reliable system at around half the cost of competing products."
+      "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people.",
+      "Multi-Project Program Delivery: manages concurrent client projects at Vol Case, supported by automation and AI-assisted quoting workflows.",
+      "Product Development and Commercialization: owns and operates SourceMade, including a storage crate and SourceSteer, a foot-controlled steering system developed to address a gap in the kayak market."
     ],
     "best_fit_roles": [
       "Manufacturing, process, or NPI engineer (primary)",
@@ -25,15 +25,17 @@
     ],
     "fit_notes": "Primary fit: manufacturing, process, or NPI engineering, and CAD-to-production. Technical applications is an additional area of practice. Tennessee, open to U.S. remote."
   },
+  "ai_and_automation": {
+    "summary": "At Vol Case, first built automation tools, then AI tools, to improve efficiency, consistency, quality, and speed in quoting and production workflows.",
+    "includes": [
+      "Onshape FeatureScript automation",
+      "Reusable design and quoting templates",
+      "AI-assisted quoting workflows",
+      "Standardized quote and production packets"
+    ],
+    "human_judgment": "Human judgment is retained where it matters, including customer communication, design decisions, and the review and approval of outputs."
+  },
   "experience": [
-    {
-      "employer": "SourceMade LLC",
-      "title": "Owner and Operator",
-      "dates": "April 2024\u2013present",
-      "location": "Knoxville, Tennessee",
-      "status": "ongoing, concurrent with primary employment",
-      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a storage crate and SourceSteer, a foot-controlled steering system developed after a gap in the kayak market for foot-controlled steering; a refined DIY solution became a commercially successful product, delivering a high-quality, reliable system at around half the cost of competing products."
-    },
     {
       "employer": "Vol Case & Container",
       "title": "Lead Design Engineer",
@@ -42,15 +44,21 @@
       "status": "current employer",
       "summary": "Leads design and CAD-to-production work for custom protective-case interiors.",
       "responsibilities_and_work": [
-        "Designs custom foam interiors and production packets.",
+        "Takes customer requirements \u2014 a drawing, part, or scan \u2014 through CAD and into vendor quote packages and shop-floor production packets.",
+        "Quote packages include a STEP of the foam as loose bodies, a drawing packet, and a 1:1 DXF for the foam vendor, with customer information removed.",
+        "Production packets include split foam layers, the finished pack-out, a CNC layout, a bill of materials, and shop instructions.",
         "Led the company-wide SolidWorks-to-Onshape transition.",
-        "Manages 5 to 15 projects at a time for clients that include multi-billion-dollar companies (names omitted).",
-        "Developed automation tools, then AI tools, to improve consistency, quality, and speed."
-      ],
-      "outcomes": [
-        "Standardized CAD and production-packet workflows used for daily quoting and production.",
-        "During this period, the company doubled revenue without hiring additional designers. That is a company outcome during his tenure, alongside the workflow, automation, and project work described \u2014 not a claim of sole credit."
+        "Built Onshape FeatureScript automation, reusable design and quoting templates, and AI-assisted quoting workflows.",
+        "Primary technical contact on design for manufacturability, tolerances, and design revisions."
       ]
+    },
+    {
+      "employer": "SourceMade LLC",
+      "title": "Owner and Operator",
+      "dates": "April 2024\u2013present",
+      "location": "Knoxville, Tennessee",
+      "status": "ongoing, concurrent with primary employment",
+      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a storage crate and SourceSteer, a foot-controlled steering system developed after a gap in the kayak market for foot-controlled steering."
     },
     {
       "employer": "Penguin Chillers",
@@ -58,9 +66,9 @@
       "dates": "August 2019\u2013May 2024",
       "location": "Knoxville, Tennessee",
       "outcomes": [
-        "Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a cold therapy product line he also designed and developed.",
-        "Built a lean assembly line through multiple departments and rebuilt the shop.",
-        "Supervised about 10 direct reports. During this period, the company grew from about 15 to 50 employees in under six months. That is a company headcount change during his tenure, alongside the shop rebuild, hiring, and process work described \u2014 not a claim of sole credit."
+        "Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a cold therapy product line he also developed.",
+        "Built a lean assembly line across multiple departments and rebuilt the shop.",
+        "Supervised about 10 direct reports. During his tenure, as one of three senior managers, the company grew from about 15 to 50 employees."
       ]
     },
     {
@@ -80,11 +88,10 @@
       "title": "Welder/Fabricator",
       "dates": "July 2017\u2013October 2017",
       "location": "Tualatin, Oregon",
-      "source_notes": "Employer, title, dates, and location come from Joshua's older resume and later application packets. The experience breakdown and answer bank do not independently list this role. Detailed duty bullets from the old resume have not been reconfirmed, so they are not published on the site."
+      "source_notes": "Employer, title, dates, and location come from Joshua's older resume and later application packets. Detailed duty bullets have not been reconfirmed and are not published."
     }
   ],
   "claim_limits": {
-    "purpose": "Prevent inferred credentials or tools that are not established. This is a factual boundary, not a request for special treatment.",
     "do_not_infer_or_invent": [
       "Certifications that are not listed, including PMP, CAPM, PE, Six Sigma, GD&T certification, NICET, CWI, or SolidWorks certification",
       "Degrees that are not listed",
@@ -92,18 +99,8 @@
       "Tolerance stack-up examples",
       "A claim that he led mechanical design in SolidWorks for industrial chillers",
       "Client or customer names at Vol Case",
-      "Phone number or home address"
+      "Phone number or home address",
+      "Unpublished metrics such as quote-time reductions, revenue change, equipment spend, or unit sales"
     ]
-  },
-  "ai_and_automation": {
-    "summary": "At Vol Case, first built automation tools, then AI tools, to improve efficiency, consistency, quality, and speed in quoting and production workflows.",
-    "includes": [
-      "Onshape FeatureScript automation",
-      "Reusable design and quoting templates",
-      "AI-assisted quoting workflows",
-      "Standardized quote and production packets"
-    ],
-    "human_judgment": "Human judgment is retained where it matters, including customer communication, design decisions, and the review and approval of outputs.",
-    "notes": "Do not invent tool names, vendors, or unpublished metrics such as quote-time reductions."
   }
 }

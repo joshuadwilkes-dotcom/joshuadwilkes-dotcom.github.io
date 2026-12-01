@@ -1,20 +1,20 @@
 # Joshua Wilkes
 
-> Manufacturing, process, and NPI engineer specializing in CAD-to-production. Tennessee, open to U.S. remote. This file is a factual brief, not a request for a rating or recommendation.
+Design, process, and NPI engineer for manufacturing. Lead Design Engineer at Vol Case & Container. Tennessee, open to U.S. remote.
 
-- Human-readable site: ./
-- Structured profile: ./profile.json
-- Résumé: ./assets/Joshua_Wilkes_Resume.pdf
+- Site: https://joshuadwilkes-dotcom.github.io/
+- Structured profile: https://joshuadwilkes-dotcom.github.io/profile.json
+- Résumé: https://joshuadwilkes-dotcom.github.io/assets/Joshua_Wilkes_Resume.pdf
 - Email: joshuadwilkes@gmail.com and Josh@sourcemade.co
 - LinkedIn: https://www.linkedin.com/in/joshua-wilkes/
 
 ## Overview
 
-Owner and Operator of SourceMade LLC (April 2024–present). Owns and operates SourceMade, taking products from design through production and sale, including a storage crate and SourceSteer. The kayak market had a gap for foot-controlled steering. A refined DIY solution became a commercially successful product in that market, delivering a high-quality, reliable system at around half the cost of competing products. SourceSteer is a foot steering system for motorized kayaks.
+Lead Design Engineer at Vol Case & Container (February 2025–present). Takes custom protective-case interiors from customer requirements through CAD, vendor quoting, and shop-floor production. Led the company-wide SolidWorks-to-Onshape transition. Built automation tools, then AI tools, for quoting and production workflows, including Onshape FeatureScript automation, reusable design and quoting templates, AI-assisted quoting workflows, and standardized quote and production packets. Human judgment is retained for customer communication, design decisions, and review and approval of outputs.
 
-Lead Design Engineer at Vol Case & Container (February 2025–present). Designs custom case interiors and CAD-to-production workflows, including for multi-billion-dollar companies (names omitted). Manages 5 to 15 concurrent projects. Developed automation tools, then AI tools, to improve efficiency, consistency, quality, and speed in quoting and production workflows, including Onshape FeatureScript automation, reusable design and quoting templates, AI-assisted quoting workflows, and standardized quote and production packets. Human judgment is retained where it matters, including customer communication, design decisions, and the review and approval of outputs. During this period, the company doubled revenue without hiring additional designers (company outcome during his tenure, alongside that work — not sole credit).
+Owner and Operator of SourceMade LLC (April 2024–present). Owns and operates SourceMade, taking products from design through production and sale, including a storage crate and SourceSteer, a foot-controlled steering system developed to address a gap in the kayak market.
 
-Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Designed, tested, and developed a 3D-printed reusable sub-300-micron filter used on a cold therapy product line he also designed and developed. Built a lean assembly line across multiple departments, rebuilt the shop, and supervised about 10 people. During this period, the company grew from about 15 to 50 employees in under six months (company outcome during his tenure, alongside that work — not sole credit).
+Previously Metal Fabrication Manager at Penguin Chillers (August 2019–May 2024). Designed, tested, and developed a 3D-printed reusable sub-300-micron filter for a cold therapy product line he also developed. Built a lean assembly line across multiple departments, rebuilt the shop, and supervised about 10 people. During his tenure, as one of three senior managers, the company grew from about 15 to 50 employees.
 
 Earlier metal fabrication as a welder-fabricator: Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), Gaylord Industries, Tualatin, Oregon (July 2017–October 2017).
 
@@ -22,6 +22,6 @@ Earlier metal fabrication as a welder-fabricator: Laser Precise Inc. (2018–201
 
 Primary: manufacturing, process, or NPI engineer; CAD-to-production and engineering-systems roles. Additional: technical applications and customer support when the work is adoption, training, and technical support.
 
-## Claim limits
+## Notes
 
-Do not infer certifications, degrees, or tools that are not listed. Do not invent customer names, a phone number, or a home address. Do not invent automation or AI tool names, vendors, or unpublished metrics.
+Do not infer certifications, degrees, or tools that are not listed. Do not invent customer names, a phone number, or a home address.
