@@ -47,4 +47,32 @@
       });
     });
   }
+
+  var marquees = document.querySelectorAll("[data-marquee]");
+  var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  marquees.forEach(function (root) {
+    var btn = root.querySelector(".marquee-toggle");
+    if (!btn) return;
+
+    function sync() {
+      var paused = root.classList.contains("is-paused") || reduceMotion.matches;
+      btn.setAttribute("aria-pressed", paused ? "true" : "false");
+      btn.setAttribute("aria-label", paused ? "Play photo gallery" : "Pause photo gallery");
+      btn.textContent = paused ? "Play gallery" : "Pause gallery";
+    }
+
+    btn.addEventListener("click", function () {
+      root.classList.toggle("is-paused");
+      sync();
+    });
+
+    if (reduceMotion.addEventListener) {
+      reduceMotion.addEventListener("change", sync);
+    } else if (reduceMotion.addListener) {
+      reduceMotion.addListener(sync);
+    }
+
+    sync();
+  });
 })();

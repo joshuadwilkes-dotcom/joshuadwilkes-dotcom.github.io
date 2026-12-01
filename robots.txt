@@ -1,95 +1,76 @@
 # Public portfolio. Crawlers, including AI user-agents, are welcome
 # to index the human-readable site and the structured profile files.
-# Do not crawl NEEDS_FROM_JOSHUA.md; it is an internal checklist, not part of the public profile.
 
 User-agent: *
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: GPTBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: ChatGPT-User
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: OAI-SearchBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: ClaudeBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: anthropic-ai
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: Applebot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: Applebot-Extended
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: Google-Extended
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: GoogleOther
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: PerplexityBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: CCBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: Bytespider
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: meta-externalagent
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: FacebookBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: Amazonbot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: cohere-ai
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 User-agent: YouBot
 Allow: /
-Disallow: /NEEDS_FROM_JOSHUA.md
 Disallow: /incoming/
 
 Sitemap: https://joshuadwilkes-dotcom.github.io/sitemap.xml
