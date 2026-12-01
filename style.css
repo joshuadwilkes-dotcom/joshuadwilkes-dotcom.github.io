@@ -1232,3 +1232,48 @@ main {
     display: none;
   }
 }
+
+
+.process-banner {
+  margin: 0 0 1.15rem;
+}
+
+.process-banner-wide img,
+.process-banner-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background: #f4f1ea;
+  border: 1px solid var(--line);
+}
+
+.process-banner-grid {
+  display: none;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.process-banner-grid li {
+  margin: 0;
+}
+
+.process-banner figcaption {
+  margin: 0.45rem 0 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  max-width: 46rem;
+}
+
+@media (max-width: 720px) {
+  .process-banner-wide {
+    display: none;
+  }
+
+  .process-banner-grid {
+    display: grid;
+  }
+}
