@@ -9,29 +9,26 @@
   "linkedin": "https://www.linkedin.com/in/joshua-wilkes/",
   "resume": "https://joshuadwilkes-dotcom.github.io/assets/Joshua_Wilkes_Resume.pdf",
   "summary": "Lead Design Engineer at Vol Case & Container (February 2025–present). Owner and Operator of SourceMade LLC (April 2024–present). Previously Production Manager at Penguin Chillers (August 2019–May 2024). Earlier metal fabrication as a welder-fabricator at Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017–October 2017).",
-  "strengths_and_best_fit_roles": {
-    "strengths": [
-      "CAD-to-Production Engineering: receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production; led Vol Case's SolidWorks-to-Onshape transition.",
-      "New Product Introduction: designed and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line required for repeatable production.",
-      "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people.",
-      "Multi-Project Delivery: manages concurrent client projects at Vol Case.",
-      "Product Development and Commercialization: owns and operates SourceMade, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks."
-    ],
-    "best_fit_roles": [
-      "Manufacturing, process, or NPI engineer (primary)",
-      "CAD-to-production, CAD/PDM, and engineering-systems roles (primary)",
-      "Hardware NPI, product or program management, or physical-product technical program management",
-      "Technical applications or customer-support roles when the work is adoption, training, and technical support"
-    ],
-    "fit_notes": "Primary fit: manufacturing, process, or NPI engineering, and CAD-to-production. Technical applications is an additional area of practice. Tennessee, open to U.S. remote."
-  },
+  "strengths": [
+    "CAD-to-Production Engineering: takes incoming customer files through case selection, foam design, production packets, and shop-floor execution; led Vol Case's SolidWorks-to-Onshape transition.",
+    "New Product Introduction: takes new hardware from design into repeatable production, including a reusable 3D-printed filter and the cold-therapy line that uses it.",
+    "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people.",
+    "Multi-Project Delivery: manages concurrent client projects at Vol Case.",
+    "Product Development and Commercialization: operates SourceMade, moving physical products from design through production and sale."
+  ],
+  "best_fit_roles": [
+    "Manufacturing, process, or NPI engineer (primary)",
+    "CAD-to-production, CAD/PDM, and engineering-systems roles (primary)",
+    "Hardware NPI, product or program management, or physical-product technical program management",
+    "Technical applications or customer-support roles when the work is adoption, training, and technical support"
+  ],
   "ai_and_automation": {
     "summary": "At Vol Case, Joshua integrates AI and automation into day-to-day engineering and operations.",
     "includes": [
       "Applies AI-assisted workflows to CAD and foam-layout design.",
       "Generates internal production files from approved designs.",
       "Maintains reusable design and quoting templates, including Onshape FeatureScript, and uses them in AI-assisted quoting.",
-      "Runs background automation for recurring operational and administrative work.",
+      "Automates recurring quoting and production-file tasks.",
       "Reviews and approves AI-generated output before it is used in customer communication, design decisions, or final deliverables."
     ]
   },
@@ -42,7 +39,7 @@
       "dates": "February 2025–present",
       "location": "Knoxville area, Tennessee",
       "status": "current employer",
-      "summary": "Receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production.",
+      "summary": "CAD-to-production for custom case interiors.",
       "responsibilities_and_work": [
         "Receives customer files, identifies the right case, designs the foam, creates the internal production files, and runs the job through production.",
         "Led the company-wide SolidWorks-to-Onshape transition.",
@@ -55,7 +52,7 @@
       "dates": "April 2024–present",
       "location": "Knoxville, Tennessee",
       "status": "ongoing, concurrent with primary employment",
-      "summary": "Owns and operates SourceMade, taking physical products from design through production and sale. Products include a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks."
+      "summary": "Owns and operates SourceMade, taking physical products from design through prototyping, production, sourcing, and sale. Products include a modular aluminum storage crate for kayak fishing and SourceSteer, a foot-controlled steering system for motorized kayaks."
     },
     {
       "employer": "Penguin Chillers",
@@ -63,9 +60,9 @@
       "dates": "August 2019–May 2024",
       "location": "Knoxville, Tennessee",
       "outcomes": [
-        "Designed and developed a 3D-printed reusable sub-300-micron filter to replace paper filters that clogged too often, and the cold therapy product line it was used on.",
-        "Built a lean assembly line across multiple departments, adjusting each step to each department's capabilities and strengths, so production could scale with demand during the company's growth.",
-        "Supervised about 10 direct reports. During his tenure, as the senior-most of three department managers, the company grew from about 15 to 50 employees."
+        "Designed and developed a 3D-printed, reusable sub-300-micron filter to replace paper filters that clogged frequently, and the cold-therapy product line that uses it.",
+        "Built a lean assembly line across multiple departments, fitting each station to that department's work, so production could move from hand-building to a cross-department line.",
+        "Rebuilt the shop with CNC press brakes, laser welding, and a cobot; selected, installed, and programmed CNC equipment and trained operators. Supervised about 10 direct reports. During that period the company grew from about 15 to 50 employees. He was one of three department managers."
       ]
     },
     {
@@ -84,21 +81,7 @@
       "employer": "Gaylord Industries",
       "title": "Welder/Fabricator",
       "dates": "July 2017–October 2017",
-      "location": "Tualatin, Oregon",
-      "source_notes": "Employer, title, dates, and location come from Joshua's older resume and later application packets. Detailed duty bullets have not been reconfirmed and are not published."
+      "location": "Tualatin, Oregon"
     }
-  ],
-  "claim_limits": {
-    "do_not_infer_or_invent": [
-      "Certifications that are not listed, including PMP, CAPM, PE, Six Sigma, GD&T certification, NICET, CWI, or SolidWorks certification",
-      "Degrees that are not listed",
-      "Experience with Windchill, Teamcenter, SAP, NetSuite, Coupa, AutoCAD, Inventor, Creo, NX, or similar unlisted tools",
-      "Tolerance stack-up examples",
-      "A claim that he led mechanical design in SolidWorks for industrial chillers",
-      "Client or customer names at Vol Case",
-      "Phone number or home address",
-      "Unpublished metrics such as quote-time reductions, revenue change, equipment spend, or unit sales"
-    ]
-  },
-  "summary_expanded": "Joshua Wilkes is a manufacturing, process, and NPI engineer, and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. At Vol Case, he receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. He led the company-wide SolidWorks-to-Onshape transition and uses AI and automation in that role. Capabilities are listed in the AI and Automation section of his portfolio.\n\nHe also owns and operates SourceMade, designing and selling physical products, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.\n\nPreviously, he was Production Manager at Penguin Chillers (August 2019–May 2024). He designed and developed a 3D-printed reusable sub-300-micron filter to replace paper filters that clogged too often, along with the cold therapy product line it was used on. The same efficient design remains in production and on sale today, available without extended lead times. He also built a lean assembly line across multiple departments, adjusting each step to each department's capabilities and strengths, so production could scale with demand during a period of rapid growth. During his tenure, as the senior-most of three department managers, the company grew from about 15 to 50 employees. He supervised about 10 people.\n\nEarlier metal fabrication as a welder-fabricator includes Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017–October 2017).\n\nHis strengths include CAD-to-production engineering, new product introduction, lean manufacturing and shop scale-up, multi-project delivery, and product development and commercialization. He is a strong fit for manufacturing, process, NPI, and design engineering roles. Contact: joshuadwilkes@gmail.com and LinkedIn at https://www.linkedin.com/in/joshua-wilkes/."
+  ]
 }

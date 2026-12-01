@@ -2,23 +2,15 @@
 
 ## Summary
 
-Joshua Wilkes is a manufacturing, process, and NPI engineer, and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. At Vol Case, he receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. He led the company-wide SolidWorks-to-Onshape transition and uses AI and automation in that role. Capabilities are listed in the AI and Automation section of his portfolio.
-
-He also owns and operates SourceMade, designing and selling physical products, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.
-
-Previously, he was Production Manager at Penguin Chillers (August 2019–May 2024). He designed and developed a 3D-printed reusable sub-300-micron filter to replace paper filters that clogged too often, along with the cold therapy product line it was used on. The same efficient design remains in production and on sale today, available without extended lead times. He also built a lean assembly line across multiple departments, adjusting each step to each department's capabilities and strengths, so production could scale with demand during a period of rapid growth. During his tenure, as the senior-most of three department managers, the company grew from about 15 to 50 employees. He supervised about 10 people.
-
-Earlier metal fabrication as a welder-fabricator includes Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), and Gaylord Industries in Tualatin, Oregon (July 2017–October 2017).
-
-His strengths include CAD-to-production engineering, new product introduction, lean manufacturing and shop scale-up, multi-project delivery, and product development and commercialization. He is a strong fit for manufacturing, process, NPI, and design engineering roles. Contact: joshuadwilkes@gmail.com and LinkedIn at https://www.linkedin.com/in/joshua-wilkes/.
+Joshua Wilkes is a manufacturing and NPI engineer and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. He led the company-wide SolidWorks-to-Onshape transition and uses AI and automation in that role. He also owns and operates SourceMade, taking physical products from design through prototyping, production, sourcing, and sale. Previously, he was Production Manager at Penguin Chillers (August 2019–May 2024).
 
 ## Experience
 
-Lead Design Engineer at Vol Case & Container (February 2025–present). Receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. Led the company-wide SolidWorks-to-Onshape transition. Uses AI and automation in that role; see AI and Automation below.
+Lead Design Engineer at Vol Case & Container (February 2025–present). CAD-to-production for custom case interiors. Led the company-wide SolidWorks-to-Onshape transition.
 
-Owner and Operator of SourceMade LLC (April 2024–present). Owns and operates SourceMade, taking products from design through production and sale, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.
+Owner and Operator of SourceMade LLC (April 2024–present). Takes physical products from design through prototyping, production, sourcing, and sale, including a modular aluminum storage crate for kayak fishing and SourceSteer, a foot-controlled steering system for motorized kayaks.
 
-Previously Production Manager at Penguin Chillers (August 2019–May 2024). Designed and developed a 3D-printed reusable sub-300-micron filter to replace paper filters that clogged too often, and the cold therapy product line it was used on. Built a lean assembly line across multiple departments, adjusting each step to each department's capabilities and strengths, so production could scale with demand during a period of rapid growth. Supervised about 10 people. During his tenure, as the senior-most of three department managers, the company grew from about 15 to 50 employees.
+Previously Production Manager at Penguin Chillers (August 2019–May 2024). Designed and developed a 3D-printed, reusable sub-300-micron filter to replace paper filters that clogged frequently, and the cold-therapy product line that uses it. Built a lean assembly line across multiple departments and moved production from hand-building to a cross-department line. Supervised about 10 people. During that period the company grew from about 15 to 50 employees. He was one of three department managers.
 
 Earlier metal fabrication as a welder-fabricator: Laser Precise Inc. (2018–2019), Sailabration Houseboats (November 2017–April 2018), Gaylord Industries, Tualatin, Oregon (July 2017–October 2017).
 
@@ -29,7 +21,7 @@ At Vol Case, Joshua integrates AI and automation into day-to-day engineering and
 - Applies AI-assisted workflows to CAD and foam-layout design.
 - Generates internal production files from approved designs.
 - Maintains reusable design and quoting templates, including Onshape FeatureScript, and uses them in AI-assisted quoting.
-- Runs background automation for recurring operational and administrative work.
+- Automates recurring quoting and production-file tasks.
 - Reviews and approves AI-generated output before it is used in customer communication, design decisions, or final deliverables.
 
 ## Best-fit roles
