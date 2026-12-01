@@ -26,8 +26,16 @@
     "fit_notes": "Primary fit: manufacturing, process, or NPI engineering, and CAD-to-production. Technical applications is an additional area of practice. Tennessee, open to U.S. remote."
   },
   "ai_and_automation": {
-    "summary": "At Vol Case, uses AI-assisted design and automation to keep work consistent, with human review at key decisions.",
-    "human_judgment": "Human judgment is retained at key decisions."
+    "summary": "At Vol Case, uses AI-assisted design and automation to take work from customer files through foam design and into production. Recurring steps are automated so the work stays consistent from job to job.",
+    "includes": [
+      "AI-assisted design workflows that take customer files through case identification and foam design",
+      "Automated creation of internal production files",
+      "Reusable design and quoting templates, including Onshape FeatureScript automation",
+      "AI-assisted quoting",
+      "Automated background tasks that keep recurring work moving",
+      "Consistency checks and review hand-offs, with a human approving key outputs"
+    ],
+    "human_judgment": "Human judgment is kept where it matters: customer communication, design decisions, and the review and approval of outputs."
   },
   "experience": [
     {
