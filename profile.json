@@ -14,7 +14,7 @@
       "CAD-to-Production Engineering: converts drawings, parts, or scans into vendor and shop-floor production packets; led Vol Case's SolidWorks-to-Onshape transition.",
       "New Product Introduction: designed and developed a 3D-printed reusable sub-300-micron filter and the cold therapy product line it supports; built the lean assembly line required for repeatable production.",
       "Lean Manufacturing and Shop Scale-Up: rebuilt fabrication at Penguin Chillers, introduced CNC equipment, trained operators, and supervised about 10 people.",
-      "Multi-Project Delivery: manages concurrent client projects at Vol Case, supported by AI-assisted design workflows and always-on automation.",
+      "Multi-Project Delivery: manages concurrent client projects at Vol Case, supported by AI-assisted design and quoting workflows and automated background AI tasks.",
       "Product Development and Commercialization: owns and operates SourceMade, including a storage crate and SourceSteer, a foot-controlled steering system for motorized kayaks."
     ],
     "best_fit_roles": [
@@ -26,11 +26,11 @@
     "fit_notes": "Primary fit: manufacturing, process, or NPI engineering, and CAD-to-production. Technical applications is an additional area of practice. Tennessee, open to U.S. remote."
   },
   "ai_and_automation": {
-    "summary": "At Vol Case, uses AI across the full design workflow, from customer requirements through CAD, quoting, and production packets, and runs automated AI tasks continuously so work keeps moving between reviews.",
+    "summary": "At Vol Case, uses AI-assisted design and quoting workflows, from customer requirements through CAD, quoting, and production packets, and automated background AI tasks that keep recurring work moving between reviews.",
     "includes": [
-      "AI-assisted design workflows from customer requirements through CAD, vendor quoting, and production packets",
+      "AI-assisted design and quoting workflows from customer requirements through CAD, vendor quoting, and production packets",
       "Onshape FeatureScript automation and reusable design and quoting templates",
-      "Always-on automated AI tasks and management that keep recurring work moving in the background"
+      "Automated background AI tasks that keep recurring work moving, with human review at decision points"
     ],
     "human_judgment": "Human judgment is retained at the decision points that matter: customer communication, design decisions, and the review and approval of outputs."
   },
@@ -55,7 +55,7 @@
         "Quote packages include a STEP of the foam as loose bodies, a drawing packet, and a 1:1 DXF for the foam vendor, with customer information removed.",
         "Production packets include split foam layers, the finished pack-out, a CNC layout, a bill of materials, and shop instructions.",
         "Led the company-wide SolidWorks-to-Onshape transition.",
-        "Built Onshape FeatureScript automation, reusable design and quoting templates, and AI-assisted design workflows that run from requirements through quoting and production packets. Runs always-on automated AI tasks, with human judgment retained for customer communication, design decisions, and review and approval.",
+        "Built Onshape FeatureScript automation, reusable design and quoting templates, and AI-assisted design and quoting workflows. Runs automated background AI tasks that keep recurring work moving, with human judgment retained for customer communication, design decisions, and review and approval.",
         "Primary technical contact for key accounts on design for manufacturability, tolerances, and design revisions."
       ]
     },
