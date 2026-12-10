@@ -21,7 +21,19 @@
   <meta name="theme-color" content="#0f1214">
   <link rel="canonical" href="https://joshuadwilkes-dotcom.github.io/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <!-- Asset versioning: style.css and script.js are referenced as ?v=<content hash> so a browser can
+       never pair new HTML with a cached older stylesheet or script (GitHub Pages sends max-age=600).
+       Run scripts/version_assets.py after any change to either file; the git pre-commit hook does it. -->
+  <link rel="stylesheet" href="style.css?v=5e633ac5">
+  <style>
+    /* Fallbacks that keep the new nav menu and project grid sane if an older style.css is served
+       from cache. The full rules live in style.css (which is loaded with a ?v= content hash). */
+    .site-nav .nav-dd-menu { display: none; }
+    .site-nav .nav-dd.is-open .nav-dd-menu { display: block; }
+    :where(.ai-sr) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+    :where(.ai-tiles) { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+    :where(.ai-thumb-svg) { display: block; width: 100%; height: 6.75rem; }
+  </style>
   <script>
     (function () {
       try {
@@ -528,6 +540,6 @@
     <p>© 2026 Joshua Wilkes. Tennessee, open to U.S. remote. <a href="mailto:Josh@sourcemade.co">Josh@sourcemade.co</a></p>
     <p class="footer-meta"><a href="profile.json">Structured profile</a> · <a href="llms.txt">Plain-text profile</a></p>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=018dabca"></script>
 </body>
 </html>

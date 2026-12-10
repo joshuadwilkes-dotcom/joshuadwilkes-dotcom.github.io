@@ -96,21 +96,48 @@
       return Array.prototype.slice.call(menu.querySelectorAll("a"));
     }
 
+    var pinned = false; // opened by click or key, so hover-out must not close it
+    var hoverTimer = null;
+    var canHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+    var desktopNav = window.matchMedia("(min-width: 921px)");
+
     function setOpen(open, returnFocus) {
       menu.hidden = !open;
       dd.classList.toggle("is-open", open);
       btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (!open) pinned = false;
       if (!open && returnFocus) btn.focus();
     }
 
     btn.addEventListener("click", function () {
-      setOpen(menu.hidden);
+      if (menu.hidden) {
+        setOpen(true);
+        pinned = true;
+      } else if (!pinned) {
+        pinned = true; // opened by hover: a click keeps it open
+      } else {
+        setOpen(false);
+      }
+    });
+
+    // Pointer devices on the desktop header may also open it by hovering.
+    dd.addEventListener("mouseenter", function () {
+      if (!canHover.matches || !desktopNav.matches) return;
+      window.clearTimeout(hoverTimer);
+      if (menu.hidden) setOpen(true);
+    });
+
+    dd.addEventListener("mouseleave", function () {
+      if (!canHover.matches || !desktopNav.matches || pinned) return;
+      window.clearTimeout(hoverTimer);
+      hoverTimer = window.setTimeout(function () { setOpen(false); }, 160);
     });
 
     btn.addEventListener("keydown", function (e) {
       if (e.key === "ArrowDown") {
         e.preventDefault();
         setOpen(true);
+        pinned = true;
         links()[0].focus();
       }
     });
