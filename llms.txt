@@ -36,8 +36,8 @@ At Vol Case, Joshua integrates AI and automation into day-to-day engineering and
 
 Each system is event-driven, with defined roles and human approval gates. Full page with structure diagrams: https://joshuadwilkes-dotcom.github.io/ai-automation.html
 
-- Personal operations assistant (In use): A personal-ops agent for calendar, inbox, errands and recurring admin.
-- Risk-governed trading desk (In use): A multi-agent desk that manages real-money trading decisions under an independent risk officer.
+- Personal operations assistant (In use): A Personal Ops Agent for calendar, inbox, errands and recurring admin.
+- Risk-governed trading desk (In use): A multi-agent desk that manages real-money trading decisions under an independent Risk Agent.
 - Job search campaign desk (In use): A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.
 - Foam-packaging design workflow (In use): Event-driven design automation for a manufacturer of custom foam packaging and case interiors.
 - Local AI offload router (Working prototype): Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.

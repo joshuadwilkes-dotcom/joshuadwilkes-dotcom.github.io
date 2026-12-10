@@ -53,7 +53,7 @@
         "item": {
           "@type": "CreativeWork",
           "name": "Personal operations assistant",
-          "description": "A personal-ops agent for calendar, inbox, errands and recurring admin.",
+          "description": "A Personal Ops Agent for calendar, inbox, errands and recurring admin.",
           "creativeWorkStatus": "In use"
         }
       },
@@ -64,7 +64,7 @@
         "item": {
           "@type": "CreativeWork",
           "name": "Risk-governed trading desk",
-          "description": "A multi-agent desk that manages real-money trading decisions under an independent risk officer.",
+          "description": "A multi-agent desk that manages real-money trading decisions under an independent Risk Agent.",
           "creativeWorkStatus": "In use"
         }
       },
@@ -169,7 +169,7 @@
           <span class="ai-card-index">01</span>
           <span class="ai-card-head">
             <span class="ai-card-title">Personal operations assistant</span>
-            <span class="ai-card-sub">A personal-ops agent for calendar, inbox, errands and recurring admin.</span>
+            <span class="ai-card-sub">A Personal Ops Agent for calendar, inbox, errands and recurring admin.</span>
           </span>
           <span class="ai-card-status">In use</span>
         </summary>
@@ -192,17 +192,17 @@
   <li class="flow-step flow-lead">
     <p class="flow-label">Coordinator</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Personal-ops agent</strong><span>Classifies the event, tracks open loops and surfaces one next decision</span></div>
+      <div class="flow-node"><strong>Personal Ops Agent</strong><span>Classifies the event, tracks open loops and surfaces one next decision</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: routed by type</span></li>
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">Specialists</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Calendar</strong><span>Holds, reminders and conflicts</span></div>
-      <div class="flow-node"><strong>Inbox triage</strong><span>Keeps important mail and clears promotions as mail arrives</span></div>
-      <div class="flow-node"><strong>Bills and spending</strong><span>Confirms payment evidence before marking anything paid</span></div>
-      <div class="flow-node"><strong>Research and errands</strong><span>Follows up on watched items, lists and bookings</span></div>
+      <div class="flow-node"><strong>Calendar Agent</strong><span>Holds, reminders and conflicts</span></div>
+      <div class="flow-node"><strong>Inbox Triage Agent</strong><span>Keeps important mail and clears promotions as mail arrives</span></div>
+      <div class="flow-node"><strong>Bills Agent</strong><span>Confirms payment evidence before marking anything paid</span></div>
+      <div class="flow-node"><strong>Errands Agent</strong><span>Follows up on watched items, lists and bookings</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: action needs approval</span></li>
@@ -229,7 +229,7 @@
           <span class="ai-card-index">02</span>
           <span class="ai-card-head">
             <span class="ai-card-title">Risk-governed trading desk</span>
-            <span class="ai-card-sub">A multi-agent desk that manages real-money trading decisions under an independent risk officer.</span>
+            <span class="ai-card-sub">A multi-agent desk that manages real-money trading decisions under an independent Risk Agent.</span>
           </span>
           <span class="ai-card-status">In use</span>
         </summary>
@@ -250,23 +250,23 @@
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">Research</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Research analyst</strong><span>Fundamentals, filings, analyst ratings and technicals</span></div>
-      <div class="flow-node"><strong>Sentiment and catalyst scanner</strong><span>Confirms whether the catalyst is real and what is driving it</span></div>
-      <div class="flow-node"><strong>News checker</strong><span>Logs each driver headline with sources; separates direct movers from sympathy moves</span></div>
+      <div class="flow-node"><strong>Research Agent</strong><span>Fundamentals, filings, analyst ratings and technicals</span></div>
+      <div class="flow-node"><strong>Scanner Agent</strong><span>Sentiment and catalysts: confirms whether the catalyst is real and what is driving it</span></div>
+      <div class="flow-node"><strong>News Agent</strong><span>Logs each driver headline with sources; separates direct movers from sympathy moves</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: research complete</span></li>
   <li class="flow-step flow-lead">
     <p class="flow-label">Proposal</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Trading lead</strong><span>Proposes a trade only after research and sentiment are in; cannot override the risk officer</span></div>
+      <div class="flow-node"><strong>Trading Lead</strong><span>Proposes a trade only after research and sentiment are in; cannot override the Risk Agent</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: trade proposed</span></li>
   <li class="flow-step flow-gate">
     <p class="flow-label">Risk gate</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Independent risk officer: final veto</strong><span>Position-size limits, daily-loss kill switch, required stop-loss and take-profit, no averaging down, single-name exposure caps. The lead cannot override a veto.</span></div>
+      <div class="flow-node"><strong>Risk Agent: final veto</strong><span>Independent of the Trading Lead. Position-size limits, daily-loss kill switch, required stop-loss and take-profit, no averaging down, single-name exposure caps. The Trading Lead cannot override a veto.</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: risk approved</span></li>
@@ -280,14 +280,14 @@
   <li class="flow-step flow-agent">
     <p class="flow-label">Execution</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Execution agent</strong><span>Places only the approved ticket, previews before placing and favors limit orders to control fill cost</span></div>
+      <div class="flow-node"><strong>Execution Agent</strong><span>Places only the approved ticket, previews before placing and favors limit orders to control fill cost</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: order filled or rejected</span></li>
   <li class="flow-step flow-output flow-step-multi">
     <p class="flow-label">Monitoring and audit</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Monitor</strong><span>Tracks positions, orders, alerts and rule breaches; escalates a kill-switch condition the moment it occurs</span></div>
+      <div class="flow-node"><strong>Monitor Agent</strong><span>Tracks positions, orders, alerts and rule breaches; escalates a kill-switch condition the moment it occurs</span></div>
       <div class="flow-node"><strong>Audit trail</strong><span>Every proposal, risk decision, approval and fill is logged</span></div>
     </div>
   </li>
@@ -313,16 +313,16 @@
   <li class="flow-step flow-trigger flow-step-multi">
     <p class="flow-label">Events</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>New posting</strong><span>Found by a regional or remote scout, or by role discovery on job boards and employer sites</span></div>
-      <div class="flow-node"><strong>Hiring signal</strong><span>The company prospector spots a company that hires for this profile</span></div>
+      <div class="flow-node"><strong>New posting</strong><span>Found by a regional or remote Role Scout on job boards and employer sites</span></div>
+      <div class="flow-node"><strong>Hiring signal</strong><span>The Prospect Agent spots a company that hires for this profile</span></div>
       <div class="flow-node"><strong>Employer reply</strong><span>A recruiter message or status change</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: new posting or reply</span></li>
   <li class="flow-step flow-lead">
-    <p class="flow-label">Campaign lead</p>
+    <p class="flow-label">Coordination</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Campaign lead</strong><span>Sets priorities and holds, and routes each role to one owner</span></div>
+      <div class="flow-node"><strong>Campaign Lead</strong><span>Sets priorities and holds, and routes each role to one owner</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: role routed</span></li>
@@ -330,15 +330,15 @@
     <p class="flow-label">Records check</p>
     <div class="flow-nodes">
       <div class="flow-node"><strong>Application tracker</strong><span>Ledger of record; blocks duplicates and counts an application only with employer evidence</span></div>
-      <div class="flow-node"><strong>Answer bank</strong><span>Single source for application answers, each logged with its source</span></div>
+      <div class="flow-node"><strong>Answers Agent</strong><span>Single source for application answers, each logged with its source</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: cleared, no duplicate</span></li>
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">Materials and review</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Apply desk</strong><span>Tailored résumé, cover letter and form answers; truthful materials only</span></div>
-      <div class="flow-node"><strong>Independent portfolio reviewer</strong><span>Objective review of the public portfolio, separate from its editor</span></div>
+      <div class="flow-node"><strong>Apply Agent</strong><span>Tailored résumé, cover letter and form answers; truthful materials only</span></div>
+      <div class="flow-node"><strong>Portfolio Reviewer</strong><span>Independent, objective review of the public portfolio, separate from its editor</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: packet ready</span></li>
@@ -387,42 +387,42 @@
   <li class="flow-step flow-agent">
     <p class="flow-label">Inbound triage</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Email triage (read-only)</strong><span>Classifies each message as a new request, project update, vendor quote or approval; extracts asks, quantities and dates. Never replies or sends.</span></div>
+      <div class="flow-node"><strong>Inbox Triage Agent (read-only)</strong><span>Classifies each message as a new request, project update, vendor quote or approval; extracts asks, quantities and dates. Never replies or sends.</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: new RFQ or quote reply</span></li>
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">RFQ and quote intake</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Customer RFQ intake</strong><span>Turns the request into a design brief and a quote-ready package</span></div>
-      <div class="flow-node"><strong>Vendor-quote tracking</strong><span>Matches each quote reply to its open request and job</span></div>
+      <div class="flow-node"><strong>RFQ Agent</strong><span>Turns the request into a design brief and a quote-ready package</span></div>
+      <div class="flow-node"><strong>Quote Tracker</strong><span>Matches each quote reply to its open request and job</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: job opened or updated</span></li>
   <li class="flow-step flow-lead flow-step-multi">
     <p class="flow-label">Live project tracker</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Project tracker</strong><span>Status, owners, dates and approvals update as each email or project change arrives; every later step writes its status back here</span></div>
-      <div class="flow-node"><strong>Design director</strong><span>Assigns the job, sets the order of work and checks each specialist&#x27;s output</span></div>
+      <div class="flow-node"><strong>Project Tracker Agent</strong><span>Status, owners, dates and approvals update as each email or project change arrives; every later step writes its status back here</span></div>
+      <div class="flow-node"><strong>Director</strong><span>Assigns the job, sets the order of work and checks each specialist&#x27;s output</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: job assigned or design change</span></li>
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">Design and drawings</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Reverse engineering</strong><span>Drawings, photos and measurements into accurate 3D models</span></div>
-      <div class="flow-node"><strong>Layout</strong><span>Fits the parts into a foam set inside the selected case</span></div>
-      <div class="flow-node"><strong>CAD design</strong><span>Parametric models of the foam set and case</span></div>
-      <div class="flow-node"><strong>Drawings</strong><span>Manufacturing drawings with title block and bill of materials</span></div>
+      <div class="flow-node"><strong>Reverse-Engineering Agent</strong><span>Drawings, photos and measurements into accurate 3D models</span></div>
+      <div class="flow-node"><strong>Layout Agent</strong><span>Fits the parts into a foam set inside the selected case</span></div>
+      <div class="flow-node"><strong>Design Agent</strong><span>Parametric models of the foam set and case</span></div>
+      <div class="flow-node"><strong>Drawing Agent</strong><span>Manufacturing drawings with title block and bill of materials</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: design ready for review</span></li>
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">QA and review</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Manufacturability review</strong><span>Pass or changes required: cutting limits, wall thickness, pocket depth, tool radii and sheet yield</span></div>
-      <div class="flow-node"><strong>Continuity check</strong><span>Part numbers, revisions, materials and BOM lines agree across model, drawing and production packet</span></div>
-      <div class="flow-node"><strong>Rework loop</strong><span>Changes required go back to the owning specialist with the location and the fix</span></div>
+      <div class="flow-node"><strong>Manufacturability Checker</strong><span>Pass or changes required: cutting limits, wall thickness, pocket depth, tool radii and sheet yield</span></div>
+      <div class="flow-node"><strong>QA Checker</strong><span>Continuity: part numbers, revisions, materials and BOM lines agree across model, drawing and production packet</span></div>
+      <div class="flow-node"><strong>Rework loop</strong><span>Changes required go back to the owning agent with the location and the fix</span></div>
     </div>
   </li>
   <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: QA passed</span></li>
@@ -482,7 +482,7 @@
   <li class="flow-step flow-agent flow-step-multi">
     <p class="flow-label">Execution path</p>
     <div class="flow-nodes">
-      <div class="flow-node"><strong>Local path</strong><span>Small model for classify and triage; larger model for summarize, extract and draft. The model server listens on the local loopback only.</span></div>
+      <div class="flow-node"><strong>Local Model Worker</strong><span>Small model for classify and triage; larger model for summarize, extract and draft. The model server listens on the local loopback only.</span></div>
       <div class="flow-node"><strong>Cloud fallback</strong><span>On battery, unreachable, error or timeout, the job runs in the cloud at once, with no retry</span></div>
     </div>
   </li>

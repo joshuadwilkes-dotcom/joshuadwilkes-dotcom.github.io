@@ -91,13 +91,13 @@
       {
         "name": "Personal operations assistant",
         "status": "In use",
-        "summary": "A personal-ops agent for calendar, inbox, errands and recurring admin.",
+        "summary": "A Personal Ops Agent for calendar, inbox, errands and recurring admin.",
         "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#personal-ops"
       },
       {
         "name": "Risk-governed trading desk",
         "status": "In use",
-        "summary": "A multi-agent desk that manages real-money trading decisions under an independent risk officer.",
+        "summary": "A multi-agent desk that manages real-money trading decisions under an independent Risk Agent.",
         "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#trading-desk"
       },
       {
