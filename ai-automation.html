@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>AI and Automation — Joshua Wilkes</title>
+  <meta name="description" content="Six AI and automation systems built by Joshua Wilkes: a personal operations assistant, a risk-governed trading desk, a job search campaign desk, a foam-packaging design workflow, a local AI offload router and the SourceBoard video app. Each shows its roles, data flow, triggers and human approval gates.">
+  <meta name="author" content="Joshua Wilkes">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="AI and Automation — Joshua Wilkes">
+  <meta property="og:description" content="Six AI and automation systems built by Joshua Wilkes: a personal operations assistant, a risk-governed trading desk, a job search campaign desk, a foam-packaging design workflow, a local AI offload router and the SourceBoard video app. Each shows its roles, data flow, triggers and human approval gates.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://joshuadwilkes-dotcom.github.io/ai-automation.html">
+  <meta property="og:image" content="https://joshuadwilkes-dotcom.github.io/assets/img/joshua-wilkes-portrait.jpg">
+  <meta property="og:locale" content="en_US">
+  <meta name="theme-color" content="#0f1214">
+  <link rel="canonical" href="https://joshuadwilkes-dotcom.github.io/ai-automation.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#page",
+  "name": "AI and Automation — Joshua Wilkes",
+  "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html",
+  "description": "Six AI and automation systems built by Joshua Wilkes: a personal operations assistant, a risk-governed trading desk, a job search campaign desk, a foam-packaging design workflow, a local AI offload router and the SourceBoard video app. Each shows its roles, data flow, triggers and human approval gates.",
+  "isPartOf": {
+    "@type": "WebSite",
+    "url": "https://joshuadwilkes-dotcom.github.io/"
+  },
+  "author": {
+    "@type": "Person",
+    "@id": "https://joshuadwilkes-dotcom.github.io/#joshua-wilkes",
+    "name": "Joshua Wilkes"
+  },
+  "mainEntity": {
+    "@type": "ItemList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#personal-ops",
+        "item": {
+          "@type": "CreativeWork",
+          "name": "Personal operations assistant",
+          "description": "A personal-ops agent for calendar, inbox, errands and recurring admin.",
+          "creativeWorkStatus": "In use"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#trading-desk",
+        "item": {
+          "@type": "CreativeWork",
+          "name": "Risk-governed trading desk",
+          "description": "A multi-agent desk that manages real-money trading decisions under an independent risk officer.",
+          "creativeWorkStatus": "In use"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#job-search-desk",
+        "item": {
+          "@type": "CreativeWork",
+          "name": "Job search campaign desk",
+          "description": "A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.",
+          "creativeWorkStatus": "In use"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 4,
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#foam-design-workflow",
+        "item": {
+          "@type": "CreativeWork",
+          "name": "Foam-packaging design workflow",
+          "description": "Event-driven design automation for a manufacturer of custom foam packaging and case interiors.",
+          "creativeWorkStatus": "In use"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#local-ai-offload",
+        "item": {
+          "@type": "CreativeWork",
+          "name": "Local AI offload router",
+          "description": "Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.",
+          "creativeWorkStatus": "Working prototype"
+        }
+      },
+      {
+        "@type": "ListItem",
+        "position": 6,
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#sourceboard",
+        "item": {
+          "@type": "CreativeWork",
+          "name": "SourceBoard video app",
+          "description": "A local-first desktop app for music-driven clip prep, storyboarding and 4K60 export.",
+          "creativeWorkStatus": "In development"
+        }
+      }
+    ]
+  }
+}
+  </script>
+</head>
+<body class="ai-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="index.html">Joshua Wilkes</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html#work">Experience</a></li>
+          <li><a href="index.html#projects">Selected Work</a></li>
+          <li><a href="index.html#sourcemade">SourceMade</a></li>
+          <li><a href="ai-automation.html" aria-current="page">AI and Automation</a></li>
+          <li><a href="index.html#strengths">Strengths</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a href="assets/Joshua_Wilkes_Resume.pdf" download>Résumé</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section tight ai-intro">
+      <div class="section-head"><p class="section-index">AI</p><h1 class="ai-title">AI and Automation</h1></div>
+      <div class="prose">
+        <p>Joshua builds multi-agent AI systems the way a production line is built: defined roles, explicit handoffs, checks between stations, and a human approval gate wherever work commits money, reaches another person or becomes a final deliverable.</p>
+        <p>Every system is event-driven. Work starts when something happens (a new email, a new request, a quote reply, a design change, a price or news signal, a new posting or a request from another agent), and each arrow in the charts below names the event that moves work to the next step.</p>
+        <p>Open a project to see how it is structured, what it is for and where it stands.</p>
+      </div>
+      <nav class="ai-jump" aria-label="Projects on this page">
+        <ul>
+          <li><a href="#personal-ops">Personal operations assistant</a></li>
+          <li><a href="#trading-desk">Risk-governed trading desk</a></li>
+          <li><a href="#job-search-desk">Job search campaign desk</a></li>
+          <li><a href="#foam-design-workflow">Foam-packaging design workflow</a></li>
+          <li><a href="#local-ai-offload">Local AI offload router</a></li>
+          <li><a href="#sourceboard">SourceBoard video app</a></li>
+        </ul>
+      </nav>
+      <p class="ai-legend"><span class="legend-gate">Gate</span> marks a check that can stop the work: a risk veto, a probe or human approval.</p>
+    </section>
+
+    <section class="section tight ai-projects" aria-label="Projects">
+      <details class="ai-card" id="personal-ops">
+        <summary>
+          <span class="ai-card-index">01</span>
+          <span class="ai-card-head">
+            <span class="ai-card-title">Personal operations assistant</span>
+            <span class="ai-card-sub">A personal-ops agent for calendar, inbox, errands and recurring admin.</span>
+          </span>
+          <span class="ai-card-status">In use</span>
+        </summary>
+        <div class="ai-card-body">
+          <div class="ai-goal"><h4>Goal</h4><p>Take personal admin off Joshua&#x27;s plate (calendar, inbox, bills, errands and research) and handle each item as it arrives, without an agent ever acting on his behalf unseen.</p></div>
+          <figure class="ai-flow">
+            <figcaption>How it is structured</figcaption>
+<ol class="flow" aria-label="Personal operations assistant system flow">
+  <li class="flow-step flow-trigger flow-step-multi">
+    <p class="flow-label">Events</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>New email</strong><span>Arrives in the personal inbox</span></div>
+      <div class="flow-node"><strong>Calendar change</strong><span>New invite, conflict or reminder</span></div>
+      <div class="flow-node"><strong>Bill or statement</strong><span>A new charge or payment notice</span></div>
+      <div class="flow-node"><strong>Watched item changes</strong><span>Price, listing or news on something being tracked</span></div>
+      <div class="flow-node"><strong>Direct request</strong><span>A message to the assistant</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: any event</span></li>
+  <li class="flow-step flow-lead">
+    <p class="flow-label">Coordinator</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Personal-ops agent</strong><span>Classifies the event, tracks open loops and surfaces one next decision</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: routed by type</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Specialists</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Calendar</strong><span>Holds, reminders and conflicts</span></div>
+      <div class="flow-node"><strong>Inbox triage</strong><span>Keeps important mail and clears promotions as mail arrives</span></div>
+      <div class="flow-node"><strong>Bills and spending</strong><span>Confirms payment evidence before marking anything paid</span></div>
+      <div class="flow-node"><strong>Research and errands</strong><span>Follows up on watched items, lists and bookings</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: action needs approval</span></li>
+  <li class="flow-step flow-gate">
+    <p class="flow-label">Human gate</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Owner approval</strong><span>Payments, purchases, bookings and outgoing messages wait for an explicit OK</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: approved or informational</span></li>
+  <li class="flow-step flow-output">
+    <p class="flow-label">Output</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Short update</strong><span>What changed, what is due and the one decision needed</span></div>
+    </div>
+  </li>
+</ol>
+          </figure>
+          <div class="ai-outcome"><h4>Outcome</h4><p>Admin is handled when it arrives rather than piling up, and it reaches Joshua as a short update with one decision to make. Anything that spends money or speaks for him still waits for his approval.</p></div>
+        </div>
+      </details>
+      <details class="ai-card" id="trading-desk">
+        <summary>
+          <span class="ai-card-index">02</span>
+          <span class="ai-card-head">
+            <span class="ai-card-title">Risk-governed trading desk</span>
+            <span class="ai-card-sub">A multi-agent desk that manages real-money trading decisions under an independent risk officer.</span>
+          </span>
+          <span class="ai-card-status">In use</span>
+        </summary>
+        <div class="ai-card-body">
+          <div class="ai-goal"><h4>Goal</h4><p>Apply AI to work that is high-value and high-risk, where one bad action costs real money. Research, decision, risk control and execution are separate roles with hard limits between them, so no single agent can both decide and act.</p></div>
+          <figure class="ai-flow">
+            <figcaption>How it is structured</figcaption>
+<ol class="flow" aria-label="Risk-governed trading desk system flow">
+  <li class="flow-step flow-trigger flow-step-multi">
+    <p class="flow-label">Events</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Price or volume signal</strong><span>A watched name moves or trades unusually</span></div>
+      <div class="flow-node"><strong>News or catalyst signal</strong><span>Headlines, filings, earnings or sentiment shifts</span></div>
+      <div class="flow-node"><strong>Position event</strong><span>An order fills, an alert fires or a limit is approached</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: signal detected</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Research</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Research analyst</strong><span>Fundamentals, filings, analyst ratings and technicals</span></div>
+      <div class="flow-node"><strong>Sentiment and catalyst scanner</strong><span>Confirms whether the catalyst is real and what is driving it</span></div>
+      <div class="flow-node"><strong>News checker</strong><span>Logs each driver headline with sources; separates direct movers from sympathy moves</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: research complete</span></li>
+  <li class="flow-step flow-lead">
+    <p class="flow-label">Proposal</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Trading lead</strong><span>Proposes a trade only after research and sentiment are in; cannot override the risk officer</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: trade proposed</span></li>
+  <li class="flow-step flow-gate">
+    <p class="flow-label">Risk gate</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Independent risk officer: final veto</strong><span>Position-size limits, daily-loss kill switch, required stop-loss and take-profit, no averaging down, single-name exposure caps. The lead cannot override a veto.</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: risk approved</span></li>
+  <li class="flow-step flow-gate">
+    <p class="flow-label">Human gate</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Owner approval</strong><span>Real-money orders are confirmed by Joshua before they are placed</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: owner approved</span></li>
+  <li class="flow-step flow-agent">
+    <p class="flow-label">Execution</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Execution agent</strong><span>Places only the approved ticket, previews before placing and favors limit orders to control fill cost</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: order filled or rejected</span></li>
+  <li class="flow-step flow-output flow-step-multi">
+    <p class="flow-label">Monitoring and audit</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Monitor</strong><span>Tracks positions, orders, alerts and rule breaches; escalates a kill-switch condition the moment it occurs</span></div>
+      <div class="flow-node"><strong>Audit trail</strong><span>Every proposal, risk decision, approval and fill is logged</span></div>
+    </div>
+  </li>
+</ol>
+          </figure>
+          <div class="ai-outcome"><h4>Outcome</h4><p>Every order follows a documented path: signal, research, proposal, risk decision, owner approval, a confirmed fill and a monitored position. The design goal is control, not volume. Routine text work on the research side can run on a local model to hold down cost (see Local AI offload router).</p></div>
+        </div>
+      </details>
+      <details class="ai-card" id="job-search-desk">
+        <summary>
+          <span class="ai-card-index">03</span>
+          <span class="ai-card-head">
+            <span class="ai-card-title">Job search campaign desk</span>
+            <span class="ai-card-sub">A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.</span>
+          </span>
+          <span class="ai-card-status">In use</span>
+        </summary>
+        <div class="ai-card-body">
+          <div class="ai-goal"><h4>Goal</h4><p>Run a disciplined search across regional and remote roles while keeping every application truthful, every claim sourced and every submission approved.</p></div>
+          <figure class="ai-flow">
+            <figcaption>How it is structured</figcaption>
+<ol class="flow" aria-label="Job search campaign desk system flow">
+  <li class="flow-step flow-trigger flow-step-multi">
+    <p class="flow-label">Events</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>New posting</strong><span>Found by a regional or remote scout, or by role discovery on job boards and employer sites</span></div>
+      <div class="flow-node"><strong>Hiring signal</strong><span>The company prospector spots a company that hires for this profile</span></div>
+      <div class="flow-node"><strong>Employer reply</strong><span>A recruiter message or status change</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: new posting or reply</span></li>
+  <li class="flow-step flow-lead">
+    <p class="flow-label">Campaign lead</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Campaign lead</strong><span>Sets priorities and holds, and routes each role to one owner</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: role routed</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Records check</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Application tracker</strong><span>Ledger of record; blocks duplicates and counts an application only with employer evidence</span></div>
+      <div class="flow-node"><strong>Answer bank</strong><span>Single source for application answers, each logged with its source</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: cleared, no duplicate</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Materials and review</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Apply desk</strong><span>Tailored résumé, cover letter and form answers; truthful materials only</span></div>
+      <div class="flow-node"><strong>Independent portfolio reviewer</strong><span>Objective review of the public portfolio, separate from its editor</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: packet ready</span></li>
+  <li class="flow-step flow-gate">
+    <p class="flow-label">Human gate</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Owner approval before submission</strong><span>Nothing is submitted until Joshua approves the packet</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: approved</span></li>
+  <li class="flow-step flow-output">
+    <p class="flow-label">Output</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Submission and follow-up</strong><span>One submitting process; the tracker records the result</span></div>
+    </div>
+  </li>
+</ol>
+          </figure>
+          <div class="ai-outcome"><h4>Outcome</h4><p>Each posting moves through discovery, records, materials and review with one owner at each step, so applications go out through a single process, answers come from one source, and Joshua decides what is sent.</p></div>
+        </div>
+      </details>
+      <details class="ai-card" id="foam-design-workflow">
+        <summary>
+          <span class="ai-card-index">04</span>
+          <span class="ai-card-head">
+            <span class="ai-card-title">Foam-packaging design workflow</span>
+            <span class="ai-card-sub">Event-driven design automation for a manufacturer of custom foam packaging and case interiors.</span>
+          </span>
+          <span class="ai-card-status">In use</span>
+        </summary>
+        <div class="ai-card-body">
+          <div class="ai-goal"><h4>Goal</h4><p>Move each request from the inbox to a manufacturable, documented foam design with no manual hand-offs to chase, while customer data stays confidential and a design engineer stays accountable for every deliverable.</p></div>
+          <figure class="ai-flow">
+            <figcaption>How it is structured</figcaption>
+<ol class="flow" aria-label="Foam-packaging design workflow system flow">
+  <li class="flow-step flow-trigger flow-step-multi">
+    <p class="flow-label">Events</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>New email</strong><span>Customer, vendor or internal message</span></div>
+      <div class="flow-node"><strong>New RFQ</strong><span>A request for quote with parts, drawings or photos</span></div>
+      <div class="flow-node"><strong>Quote reply</strong><span>A vendor responds to an open request</span></div>
+      <div class="flow-node"><strong>Design change</strong><span>A customer revision or an internal change to an open job</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: new email</span></li>
+  <li class="flow-step flow-agent">
+    <p class="flow-label">Inbound triage</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Email triage (read-only)</strong><span>Classifies each message as a new request, project update, vendor quote or approval; extracts asks, quantities and dates. Never replies or sends.</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: new RFQ or quote reply</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">RFQ and quote intake</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Customer RFQ intake</strong><span>Turns the request into a design brief and a quote-ready package</span></div>
+      <div class="flow-node"><strong>Vendor-quote tracking</strong><span>Matches each quote reply to its open request and job</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: job opened or updated</span></li>
+  <li class="flow-step flow-lead flow-step-multi">
+    <p class="flow-label">Live project tracker</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Project tracker</strong><span>Status, owners, dates and approvals update as each email or project change arrives; every later step writes its status back here</span></div>
+      <div class="flow-node"><strong>Design director</strong><span>Assigns the job, sets the order of work and checks each specialist&#x27;s output</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: job assigned or design change</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Design and drawings</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Reverse engineering</strong><span>Drawings, photos and measurements into accurate 3D models</span></div>
+      <div class="flow-node"><strong>Layout</strong><span>Fits the parts into a foam set inside the selected case</span></div>
+      <div class="flow-node"><strong>CAD design</strong><span>Parametric models of the foam set and case</span></div>
+      <div class="flow-node"><strong>Drawings</strong><span>Manufacturing drawings with title block and bill of materials</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: design ready for review</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">QA and review</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Manufacturability review</strong><span>Pass or changes required: cutting limits, wall thickness, pocket depth, tool radii and sheet yield</span></div>
+      <div class="flow-node"><strong>Continuity check</strong><span>Part numbers, revisions, materials and BOM lines agree across model, drawing and production packet</span></div>
+      <div class="flow-node"><strong>Rework loop</strong><span>Changes required go back to the owning specialist with the location and the fix</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: QA passed</span></li>
+  <li class="flow-step flow-gate">
+    <p class="flow-label">Human gate</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Design engineer approval</strong><span>Nothing goes to production, a vendor or a customer without sign-off</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: approved</span></li>
+  <li class="flow-step flow-output">
+    <p class="flow-label">Output</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Release</strong><span>Approved layout, model and drawings to production; quotes and drawings sent by the engineer</span></div>
+    </div>
+  </li>
+</ol>
+          </figure>
+          <div class="ai-outcome"><h4>Outcome</h4><p>Work moves on events, not on a timer: an email or a design change updates the tracker immediately, and the next owner picks it up. Designs are checked for manufacturability and consistency before an engineer signs off. The inbox is read-only, and customer and supplier data stay inside the workflow.</p></div>
+        </div>
+      </details>
+      <details class="ai-card" id="local-ai-offload">
+        <summary>
+          <span class="ai-card-index">05</span>
+          <span class="ai-card-head">
+            <span class="ai-card-title">Local AI offload router</span>
+            <span class="ai-card-sub">Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.</span>
+          </span>
+          <span class="ai-card-status">Working prototype</span>
+        </summary>
+        <div class="ai-card-body">
+          <div class="ai-goal"><h4>Goal</h4><p>Keep large, private or background text jobs out of paid cloud context by running them on a local model, without ever making an agent wait on a machine that is unavailable.</p></div>
+          <figure class="ai-flow">
+            <figcaption>How it is structured</figcaption>
+<ol class="flow" aria-label="Local AI offload router system flow">
+  <li class="flow-step flow-trigger">
+    <p class="flow-label">Events</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Request from a cloud agent</strong><span>Task type, size and flags: private, background, interactive, final or sensitive</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: job submitted</span></li>
+  <li class="flow-step flow-lead">
+    <p class="flow-label">Routing rules</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Router</strong><span>Cloud for sensitive actions, interactive replies, final output and small jobs. Local for large, batch, private or background work, or data already on the local machine.</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: local candidate</span></li>
+  <li class="flow-step flow-gate">
+    <p class="flow-label">Availability probe</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Machine and model check</strong><span>Machine connected, on AC power (never on battery) and the model server answering. A recent failure is cached so a known-bad path is not retried.</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: probe result</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Execution path</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Local path</strong><span>Small model for classify and triage; larger model for summarize, extract and draft. The model server listens on the local loopback only.</span></div>
+      <div class="flow-node"><strong>Cloud fallback</strong><span>On battery, unreachable, error or timeout, the job runs in the cloud at once, with no retry</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: result returned</span></li>
+  <li class="flow-step flow-output flow-step-multi">
+    <p class="flow-label">Review and log</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Cloud review</strong><span>Local output is a first pass; anything final is reviewed in the cloud</span></div>
+      <div class="flow-node"><strong>Decision log</strong><span>Path, model and latency recorded for every job</span></div>
+    </div>
+  </li>
+</ol>
+          </figure>
+          <div class="ai-outcome"><h4>Outcome</h4><p>A working prototype in active development. The routing rules, power and availability probe, model tiers, cloud fallback and decision log are built; current work is making the handoff dependable enough to run unattended.</p></div>
+        </div>
+      </details>
+      <details class="ai-card" id="sourceboard">
+        <summary>
+          <span class="ai-card-index">06</span>
+          <span class="ai-card-head">
+            <span class="ai-card-title">SourceBoard video app</span>
+            <span class="ai-card-sub">A local-first desktop app for music-driven clip prep, storyboarding and 4K60 export.</span>
+          </span>
+          <span class="ai-card-status">In development</span>
+        </summary>
+        <div class="ai-card-body">
+          <div class="ai-goal"><h4>Goal</h4><p>Plan and cut a music video against a song on one workstation, from song analysis to a 4K60 master, with no accounts or paid services.</p></div>
+          <figure class="ai-flow">
+            <figcaption>How it is structured</figcaption>
+<ol class="flow" aria-label="SourceBoard video app system flow">
+  <li class="flow-step flow-trigger flow-step-multi">
+    <p class="flow-label">Events</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Song added</strong><span>Copied into a portable project folder</span></div>
+      <div class="flow-node"><strong>Clips added</strong><span>Copied in; originals are not touched</span></div>
+      <div class="flow-node"><strong>Edit or export request</strong><span>Timeline changes, sketch requests and renders</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: song added</span></li>
+  <li class="flow-step flow-agent">
+    <p class="flow-label">Analysis</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Audio analysis</strong><span>Beats, tempo, onsets and loudness drive the waveform and beat markers</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: clips added</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Clip prep</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Include chunks</strong><span>Marks the usable sections of each clip</span></div>
+      <div class="flow-node"><strong>Media bin</strong><span>Thumbnails, tags and durations; sortable</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: chunks marked</span></li>
+  <li class="flow-step flow-lead">
+    <p class="flow-label">Timeline</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Beat-aligned timeline</strong><span>Lanes under the waveform; regions snap to beats; clips land on video tracks with linked audio</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: shot notes written</span></li>
+  <li class="flow-step flow-agent flow-step-multi">
+    <p class="flow-label">Storyboard (optional)</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>Prompt drafting</strong><span>A local language model turns shot notes into image prompts</span></div>
+      <div class="flow-node"><strong>Sketch rendering</strong><span>A local image model renders storyboard frames</span></div>
+    </div>
+  </li>
+  <li class="flow-edge" aria-hidden="false"><span class="flow-edge-label">on: export requested</span></li>
+  <li class="flow-step flow-output">
+    <p class="flow-label">Export</p>
+    <div class="flow-nodes">
+      <div class="flow-node"><strong>4K60 render</strong><span>H.264, HEVC or ProRes through ffmpeg, with hardware encoding when available; song and clip audio mixed down</span></div>
+    </div>
+  </li>
+</ol>
+          </figure>
+          <div class="ai-outcome"><h4>Outcome</h4><p>The current build covers the full path from song analysis and clip prep to a 4K60 export, running entirely on the local machine.</p></div>
+          <div><h4>Stack</h4><p>React and TypeScript front end, FastAPI back end on localhost, librosa for audio analysis and ffmpeg for rendering, with end-to-end tests for clip import, export and sketch generation.</p></div>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Joshua Wilkes. <a href="index.html">Back to the portfolio</a></p>
+    <p class="footer-meta"><a href="profile.json">Structured profile</a> · <a href="llms.txt">Plain-text profile</a></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

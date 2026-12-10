@@ -32,6 +32,17 @@ At Vol Case, Joshua integrates AI and automation into day-to-day engineering and
 - Automates recurring quoting and production-file tasks.
 - Reviews and approves AI-generated output before it is used in customer communication, design decisions, or final deliverables.
 
+### AI and Automation projects
+
+Each system is event-driven, with defined roles and human approval gates. Full page with structure diagrams: https://joshuadwilkes-dotcom.github.io/ai-automation.html
+
+- Personal operations assistant (In use): A personal-ops agent for calendar, inbox, errands and recurring admin.
+- Risk-governed trading desk (In use): A multi-agent desk that manages real-money trading decisions under an independent risk officer.
+- Job search campaign desk (In use): A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.
+- Foam-packaging design workflow (In use): Event-driven design automation for a manufacturer of custom foam packaging and case interiors.
+- Local AI offload router (Working prototype): Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.
+- SourceBoard video app (In development): A local-first desktop app for music-driven clip prep, storyboarding and 4K60 export.
+
 ## Best-fit roles
 
 Primary: manufacturing, process, NPI, or design engineering roles; CAD-to-production and engineering-systems roles. Additional: technical applications and customer support when the work is adoption, training, and technical support. Tennessee, open to U.S. remote. U.S. citizen.

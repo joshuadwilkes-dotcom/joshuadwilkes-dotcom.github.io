@@ -84,5 +84,46 @@
       "location": "Tualatin, Oregon"
     }
   ],
-  "summary_expanded": "Joshua Wilkes is a manufacturing, process, and NPI engineer, and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. At Vol Case, he receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. He led the company-wide SolidWorks-to-Onshape transition and uses AI and automation in that role. Capabilities are listed in the AI and Automation section of his portfolio.\n\nHe also owns and operates SourceMade, designing and selling physical products, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.\n\nPreviously, he was Production Manager at Penguin Chillers (Aug 2019–Apr 2024). He designed, tested, and developed the first commercially available reusable 3D-printed sub-300-micron filter, used in a line of cold-therapy products he designed and developed. The same efficient design remains in production and on sale today, without extended lead times. He also built a lean assembly line across multiple departments, fitting each station to that department's work, and moved production from hand-building to a cross-department line. During his tenure, as the most senior of three department managers, the company grew from about 15 to 50 employees. He supervised about 10 people.\n\nEarlier metal fabrication as a welder-fabricator includes Laser Precise Inc. (Apr 2018–Aug 2019), Sailabration Houseboats (Nov 2017–Apr 2018), and Gaylord Industries in Tualatin, Oregon (Jul 2016–Oct 2017).\n\nHis strengths include CAD-to-production engineering, new product introduction, lean manufacturing and shop scale-up, multi-project delivery, and product development and commercialization. His work is in manufacturing, process, NPI, and CAD-to-production engineering, and in technical applications and customer support when the work is adoption, training, and technical support. Contact: joshuadwilkes@gmail.com and LinkedIn at https://www.linkedin.com/in/joshua-wilkes/."
+  "summary_expanded": "Joshua Wilkes is a manufacturing, process, and NPI engineer, and Lead Design Engineer at Vol Case & Container in Tennessee. He is a U.S. citizen and is open to U.S. remote work. At Vol Case, he receives customer files, identifies the case, designs the foam, creates the internal production files, and runs the job through production. He led the company-wide SolidWorks-to-Onshape transition and uses AI and automation in that role. Capabilities are listed in the AI and Automation section of his portfolio.\n\nHe also owns and operates SourceMade, designing and selling physical products, including a modular, open-source storage solution for anglers and SourceSteer, a foot-controlled steering system for motorized kayaks.\n\nPreviously, he was Production Manager at Penguin Chillers (Aug 2019–Apr 2024). He designed, tested, and developed the first commercially available reusable 3D-printed sub-300-micron filter, used in a line of cold-therapy products he designed and developed. The same efficient design remains in production and on sale today, without extended lead times. He also built a lean assembly line across multiple departments, fitting each station to that department's work, and moved production from hand-building to a cross-department line. During his tenure, as the most senior of three department managers, the company grew from about 15 to 50 employees. He supervised about 10 people.\n\nEarlier metal fabrication as a welder-fabricator includes Laser Precise Inc. (Apr 2018–Aug 2019), Sailabration Houseboats (Nov 2017–Apr 2018), and Gaylord Industries in Tualatin, Oregon (Jul 2016–Oct 2017).\n\nHis strengths include CAD-to-production engineering, new product introduction, lean manufacturing and shop scale-up, multi-project delivery, and product development and commercialization. His work is in manufacturing, process, NPI, and CAD-to-production engineering, and in technical applications and customer support when the work is adoption, training, and technical support. Contact: joshuadwilkes@gmail.com and LinkedIn at https://www.linkedin.com/in/joshua-wilkes/.",
+  "ai_automation_projects": {
+    "page": "https://joshuadwilkes-dotcom.github.io/ai-automation.html",
+    "projects": [
+      {
+        "name": "Personal operations assistant",
+        "status": "In use",
+        "summary": "A personal-ops agent for calendar, inbox, errands and recurring admin.",
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#personal-ops"
+      },
+      {
+        "name": "Risk-governed trading desk",
+        "status": "In use",
+        "summary": "A multi-agent desk that manages real-money trading decisions under an independent risk officer.",
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#trading-desk"
+      },
+      {
+        "name": "Job search campaign desk",
+        "status": "In use",
+        "summary": "A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.",
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#job-search-desk"
+      },
+      {
+        "name": "Foam-packaging design workflow",
+        "status": "In use",
+        "summary": "Event-driven design automation for a manufacturer of custom foam packaging and case interiors.",
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#foam-design-workflow"
+      },
+      {
+        "name": "Local AI offload router",
+        "status": "Working prototype",
+        "summary": "Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.",
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#local-ai-offload"
+      },
+      {
+        "name": "SourceBoard video app",
+        "status": "In development",
+        "summary": "A local-first desktop app for music-driven clip prep, storyboarding and 4K60 export.",
+        "url": "https://joshuadwilkes-dotcom.github.io/ai-automation.html#sourceboard"
+      }
+    ]
+  }
 }

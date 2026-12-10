@@ -75,4 +75,16 @@
 
     sync();
   });
+  function openFromHash() {
+    var id = window.location.hash.slice(1);
+    if (!id) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === "DETAILS") {
+      el.open = true;
+      el.scrollIntoView();
+    }
+  }
+
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
 })();
