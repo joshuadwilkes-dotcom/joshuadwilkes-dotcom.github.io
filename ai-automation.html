@@ -130,7 +130,19 @@
           <li><a href="index.html#work">Experience</a></li>
           <li><a href="index.html#projects">Selected Work</a></li>
           <li><a href="index.html#sourcemade">SourceMade</a></li>
-          <li><a href="ai-automation.html" aria-current="page">AI and Automation</a></li>
+          <li class="nav-dd is-current-page">
+            <a class="nav-dd-fallback" href="ai-automation.html">AI &amp; Automation</a>
+            <ul class="nav-dd-menu" id="nav-dd-menu" aria-label="AI and Automation projects" hidden>
+              <li><a class="nav-dd-all" href="ai-automation.html" aria-current="page">All automation projects</a></li>
+              <li class="nav-dd-sep" role="separator"></li>
+              <li><a href="ai-automation.html#personal-ops">Personal operations assistant</a></li>
+              <li><a href="ai-automation.html#trading-desk">Risk-governed trading desk</a></li>
+              <li><a href="ai-automation.html#job-search-desk">Job search campaign desk</a></li>
+              <li><a href="ai-automation.html#foam-design-workflow">Foam-packaging design workflow</a></li>
+              <li><a href="ai-automation.html#local-ai-offload">Local AI offload router</a></li>
+              <li><a href="ai-automation.html#sourceboard">SourceBoard video app</a></li>
+            </ul>
+          </li>
           <li><a href="index.html#strengths">Strengths</a></li>
           <li><a href="index.html#contact">Contact</a></li>
           <li><a href="assets/Joshua_Wilkes_Resume.pdf" download>Résumé</a></li>
@@ -147,36 +159,96 @@
       <div class="section-head"><p class="section-index">AI</p><h1 class="ai-title">AI and Automation</h1></div>
       <div class="prose">
         <p>Joshua builds multi-agent AI systems the way a production line is built: defined roles, explicit handoffs, checks between stations, and a human approval gate wherever work commits money, reaches another person or becomes a final deliverable.</p>
-        <p>Every system is event-driven. Work starts when something happens (a new email, a new request, a quote reply, a design change, a price or news signal, a new posting or a request from another agent), and each arrow in the charts below names the event that moves work to the next step.</p>
-        <p>Open a project to see how it is structured, what it is for and where it stands.</p>
+        <p>Every system is event-driven. Work starts when something happens (a new email, a new request, a quote reply, a design change, a price or news signal, a new posting or a request from another agent), and each arrow in the charts names the event that moves work to the next step.</p>
+        <p>Select a project to see how it is structured, what it is for and where it stands.</p>
       </div>
-      <nav class="ai-jump" aria-label="Projects on this page">
-        <ul>
-          <li><a href="#personal-ops">Personal operations assistant</a></li>
-          <li><a href="#trading-desk">Risk-governed trading desk</a></li>
-          <li><a href="#job-search-desk">Job search campaign desk</a></li>
-          <li><a href="#foam-design-workflow">Foam-packaging design workflow</a></li>
-          <li><a href="#local-ai-offload">Local AI offload router</a></li>
-          <li><a href="#sourceboard">SourceBoard video app</a></li>
-        </ul>
-      </nav>
-      <p class="ai-legend"><span class="legend-gate">Gate</span> marks a check that can stop the work: a risk veto, a probe or human approval.</p>
     </section>
 
-    <section class="section tight ai-projects" aria-label="Projects">
-      <details class="ai-card" id="personal-ops">
-        <summary>
-          <span class="ai-card-index">01</span>
-          <span class="ai-card-head">
-            <span class="ai-card-title">Personal operations assistant</span>
-            <span class="ai-card-sub">A Personal Ops Agent for calendar, inbox, errands and recurring admin.</span>
-          </span>
-          <span class="ai-card-status">In use</span>
-        </summary>
-        <div class="ai-card-body">
-          <div class="ai-goal"><h4>Goal</h4><p>Take personal admin off Joshua&#x27;s plate (calendar, inbox, bills, errands and research) and handle each item as it arrives, without an agent ever acting on his behalf unseen.</p></div>
-          <figure class="ai-flow">
-            <figcaption>How it is structured</figcaption>
+    <section class="section tight ai-board" id="ai-projects" aria-labelledby="ai-projects-title" data-ai-board>
+      <h2 class="ai-sr" id="ai-projects-title">Projects</h2>
+      <div class="ai-tiles">
+        <div class="ai-tile" data-id="personal-ops">
+          <a class="ai-tile-link" href="#personal-ops">
+            <span class="ai-thumb"><svg class="ai-thumb-svg" viewBox="0 0 240 120" focusable="false" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect class="t-evt" x="8" y="16" width="38" height="22" rx="4"/><rect class="t-evt" x="8" y="49" width="38" height="22" rx="4"/><rect class="t-evt" x="8" y="82" width="38" height="22" rx="4"/><path class="t-line" d="M46 27L70 56"/><path class="t-line" d="M46 60L70 60"/><path class="t-line" d="M46 93L70 64"/><rect class="t-lead" x="70" y="42" width="50" height="36" rx="4"/><rect class="t-bar" x="77" y="55" width="36" height="2" rx="1"/><rect class="t-bar" x="77" y="60" width="30" height="2" rx="1"/><path class="t-line" d="M120 55L150 28"/><path class="t-line" d="M120 65L150 92"/><path class="t-line" d="M120 60L150 60"/><rect class="t-node" x="150" y="14" width="52" height="22" rx="4"/><rect class="t-bar" x="156" y="22" width="38" height="2" rx="1"/><rect class="t-node" x="150" y="84" width="52" height="22" rx="4"/><rect class="t-bar" x="156" y="92" width="38" height="2" rx="1"/><rect class="t-gate" x="150" y="49" width="52" height="22" rx="4"/><rect class="t-bar" x="156" y="58" width="30" height="2" rx="1"/><path class="t-line" d="M202 60L214 60"/><rect class="t-out" x="214" y="50" width="18" height="20" rx="4"/></svg></span>
+            <span class="ai-tile-body">
+              <span class="ai-tile-meta"><span class="ai-tile-index">01</span><span class="ai-status">In use</span></span>
+              <span class="ai-tile-title">Personal operations assistant</span>
+              <span class="ai-tile-sub">A Personal Ops Agent for calendar, inbox, errands and recurring admin.</span>
+              <span class="ai-tile-cta"><span class="cta-open">View details</span><span class="cta-close">Hide details</span><span class="cta-arrow" aria-hidden="true"></span></span>
+            </span>
+          </a>
+        </div>
+        <div class="ai-tile" data-id="trading-desk">
+          <a class="ai-tile-link" href="#trading-desk">
+            <span class="ai-thumb"><svg class="ai-thumb-svg" viewBox="0 0 240 120" focusable="false" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect class="t-node" x="6" y="14" width="34" height="20" rx="4"/><rect class="t-node" x="6" y="50" width="34" height="20" rx="4"/><rect class="t-node" x="6" y="86" width="34" height="20" rx="4"/><path class="t-line" d="M40 24L56 56"/><path class="t-line" d="M40 60L56 60"/><path class="t-line" d="M40 96L56 64"/><rect class="t-lead" x="56" y="44" width="32" height="32" rx="4"/><path class="t-line" d="M88 60L98 60"/><path class="t-gate t-gate-big" d="M124 32L152 60L124 88L96 60Z"/><rect class="t-bar" x="111" y="57" width="26" height="2" rx="1"/><path class="t-line" d="M152 60L160 60"/><path class="t-gate" d="M174 45L189 60L174 75L159 60Z"/><path class="t-line" d="M189 60L198 60"/><rect class="t-node" x="198" y="28" width="36" height="22" rx="4"/><rect class="t-node" x="198" y="70" width="36" height="22" rx="4"/><path class="t-line" d="M198 60L198 39"/><path class="t-line" d="M198 60L198 81"/></svg></span>
+            <span class="ai-tile-body">
+              <span class="ai-tile-meta"><span class="ai-tile-index">02</span><span class="ai-status">In use</span></span>
+              <span class="ai-tile-title">Risk-governed trading desk</span>
+              <span class="ai-tile-sub">A multi-agent desk that manages real-money trading decisions under an independent Risk Agent.</span>
+              <span class="ai-tile-cta"><span class="cta-open">View details</span><span class="cta-close">Hide details</span><span class="cta-arrow" aria-hidden="true"></span></span>
+            </span>
+          </a>
+        </div>
+        <div class="ai-tile" data-id="job-search-desk">
+          <a class="ai-tile-link" href="#job-search-desk">
+            <span class="ai-thumb"><svg class="ai-thumb-svg" viewBox="0 0 240 120" focusable="false" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect class="t-lead" x="6" y="42" width="42" height="36" rx="4"/><rect class="t-bar" x="13" y="56" width="28" height="2" rx="1"/><rect class="t-bar" x="13" y="61" width="22" height="2" rx="1"/><path class="t-line" d="M48 54L74 26"/><path class="t-line" d="M48 60L74 60"/><path class="t-line" d="M48 66L74 94"/><rect class="t-node" x="74" y="14" width="52" height="24" rx="4"/><rect class="t-bar" x="80" y="22" width="40" height="2" rx="1"/><rect class="t-node" x="74" y="48" width="52" height="24" rx="4"/><rect class="t-bar" x="80" y="56" width="40" height="2" rx="1"/><rect class="t-node" x="74" y="82" width="52" height="24" rx="4"/><rect class="t-bar" x="80" y="90" width="40" height="2" rx="1"/><path class="t-line" d="M126 26L154 54"/><path class="t-line" d="M126 60L154 60"/><path class="t-line" d="M126 94L154 66"/><rect class="t-gate t-gate-rect" x="154" y="44" width="40" height="32" rx="4"/><rect class="t-bar" x="160" y="57" width="28" height="2" rx="1"/><path class="t-line" d="M194 60L208 60"/><rect class="t-out" x="208" y="48" width="26" height="24" rx="4"/></svg></span>
+            <span class="ai-tile-body">
+              <span class="ai-tile-meta"><span class="ai-tile-index">03</span><span class="ai-status">In use</span></span>
+              <span class="ai-tile-title">Job search campaign desk</span>
+              <span class="ai-tile-sub">A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.</span>
+              <span class="ai-tile-cta"><span class="cta-open">View details</span><span class="cta-close">Hide details</span><span class="cta-arrow" aria-hidden="true"></span></span>
+            </span>
+          </a>
+        </div>
+        <div class="ai-tile" data-id="foam-design-workflow">
+          <a class="ai-tile-link" href="#foam-design-workflow">
+            <span class="ai-thumb"><svg class="ai-thumb-svg" viewBox="0 0 240 120" focusable="false" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect class="t-evt" x="4" y="14" width="28" height="14" rx="4"/><rect class="t-evt" x="4" y="38" width="28" height="14" rx="4"/><rect class="t-evt" x="4" y="62" width="28" height="14" rx="4"/><rect class="t-evt" x="4" y="86" width="28" height="14" rx="4"/><path class="t-line" d="M32 21L40 60"/><path class="t-line" d="M32 45L40 60"/><path class="t-line" d="M32 69L40 60"/><path class="t-line" d="M32 93L40 60"/><rect class="t-node" x="40" y="46" width="26" height="28" rx="4"/><path class="t-line" d="M66 60L72 60"/><rect class="t-node" x="72" y="32" width="26" height="20" rx="4"/><rect class="t-node" x="72" y="68" width="26" height="20" rx="4"/><path class="t-line" d="M98 42L104 60"/><path class="t-line" d="M98 78L104 60"/><rect class="t-lead" x="104" y="44" width="26" height="32" rx="4"/><path class="t-line" d="M130 60L136 60"/><rect class="t-node" x="136" y="14" width="28" height="14" rx="4"/><rect class="t-node" x="136" y="36" width="28" height="14" rx="4"/><rect class="t-node" x="136" y="58" width="28" height="14" rx="4"/><rect class="t-node" x="136" y="80" width="28" height="14" rx="4"/><path class="t-line" d="M164 21L170 60"/><path class="t-line" d="M164 43L170 60"/><path class="t-line" d="M164 65L170 60"/><path class="t-line" d="M164 87L170 60"/><rect class="t-node" x="170" y="32" width="26" height="20" rx="4"/><rect class="t-node" x="170" y="68" width="26" height="20" rx="4"/><path class="t-line" d="M196 42L202 60"/><path class="t-line" d="M196 78L202 60"/><rect class="t-gate t-gate-rect" x="202" y="44" width="34" height="32" rx="4"/><rect class="t-bar" x="207" y="57" width="24" height="2" rx="1"/></svg></span>
+            <span class="ai-tile-body">
+              <span class="ai-tile-meta"><span class="ai-tile-index">04</span><span class="ai-status">In use</span></span>
+              <span class="ai-tile-title">Foam-packaging design workflow</span>
+              <span class="ai-tile-sub">Event-driven design automation for a manufacturer of custom foam packaging and case interiors.</span>
+              <span class="ai-tile-cta"><span class="cta-open">View details</span><span class="cta-close">Hide details</span><span class="cta-arrow" aria-hidden="true"></span></span>
+            </span>
+          </a>
+        </div>
+        <div class="ai-tile" data-id="local-ai-offload">
+          <a class="ai-tile-link" href="#local-ai-offload">
+            <span class="ai-thumb"><svg class="ai-thumb-svg" viewBox="0 0 240 120" focusable="false" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect class="t-evt" x="6" y="46" width="40" height="28" rx="4"/><rect class="t-bar" x="12" y="57" width="26" height="2" rx="1"/><path class="t-line" d="M46 60L66 60"/><rect class="t-lead" x="66" y="38" width="42" height="44" rx="4"/><rect class="t-bar" x="73" y="55" width="28" height="2" rx="1"/><rect class="t-bar" x="73" y="60" width="22" height="2" rx="1"/><path class="t-line" d="M108 50L138 26"/><path class="t-line" d="M108 70L138 94"/><rect class="t-node" x="138" y="12" width="56" height="28" rx="4"/><rect class="t-bar" x="145" y="22" width="42" height="2" rx="1"/><rect class="t-evt" x="138" y="80" width="56" height="28" rx="4"/><rect class="t-bar" x="145" y="90" width="42" height="2" rx="1"/><path class="t-line t-dash" d="M166 40L166 80"/><path class="t-arrow" d="M162.5 75L166 80L169.5 75Z"/><path class="t-line" d="M194 26L212 52"/><path class="t-line" d="M194 94L212 68"/><rect class="t-out" x="206" y="48" width="28" height="24" rx="4"/></svg></span>
+            <span class="ai-tile-body">
+              <span class="ai-tile-meta"><span class="ai-tile-index">05</span><span class="ai-status">Working prototype</span></span>
+              <span class="ai-tile-title">Local AI offload router</span>
+              <span class="ai-tile-sub">Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.</span>
+              <span class="ai-tile-cta"><span class="cta-open">View details</span><span class="cta-close">Hide details</span><span class="cta-arrow" aria-hidden="true"></span></span>
+            </span>
+          </a>
+        </div>
+        <div class="ai-tile" data-id="sourceboard">
+          <a class="ai-tile-link" href="#sourceboard">
+            <span class="ai-thumb"><svg class="ai-thumb-svg" viewBox="0 0 240 120" focusable="false" aria-hidden="true" preserveAspectRatio="xMidYMid meet"><rect class="t-wave" x="14.0" y="23.0" width="3" height="6.0" rx="1.5"/><rect class="t-wave" x="19.6" y="20.9" width="3" height="10.3" rx="1.5"/><rect class="t-wave" x="25.2" y="18.8" width="3" height="14.3" rx="1.5"/><rect class="t-wave" x="30.8" y="17.8" width="3" height="16.4" rx="1.5"/><rect class="t-wave" x="36.4" y="18.4" width="3" height="15.2" rx="1.5"/><rect class="t-wave" x="42.0" y="20.7" width="3" height="10.7" rx="1.5"/><rect class="t-wave" x="47.6" y="22.0" width="3" height="8.0" rx="1.5"/><rect class="t-wave" x="53.2" y="18.6" width="3" height="14.8" rx="1.5"/><rect class="t-wave" x="58.8" y="16.4" width="3" height="19.2" rx="1.5"/><rect class="t-wave" x="64.4" y="16.2" width="3" height="19.6" rx="1.5"/><rect class="t-wave" x="70.0" y="18.1" width="3" height="15.8" rx="1.5"/><rect class="t-wave" x="75.6" y="21.4" width="3" height="9.2" rx="1.5"/><rect class="t-wave" x="81.2" y="20.9" width="3" height="10.1" rx="1.5"/><rect class="t-wave" x="86.8" y="18.2" width="3" height="15.6" rx="1.5"/><rect class="t-wave" x="92.4" y="17.2" width="3" height="17.7" rx="1.5"/><rect class="t-wave" x="98.0" y="18.0" width="3" height="16.1" rx="1.5"/><rect class="t-wave" x="103.6" y="20.1" width="3" height="11.8" rx="1.5"/><rect class="t-wave" x="109.2" y="22.7" width="3" height="6.7" rx="1.5"/><rect class="t-wave" x="114.8" y="21.3" width="3" height="9.5" rx="1.5"/><rect class="t-wave" x="120.4" y="19.7" width="3" height="12.5" rx="1.5"/><rect class="t-wave" x="126.0" y="18.6" width="3" height="14.8" rx="1.5"/><rect class="t-wave" x="131.6" y="18.8" width="3" height="14.4" rx="1.5"/><rect class="t-wave" x="137.2" y="20.5" width="3" height="10.9" rx="1.5"/><rect class="t-wave" x="142.8" y="22.5" width="3" height="7.0" rx="1.5"/><rect class="t-wave" x="148.4" y="19.3" width="3" height="13.5" rx="1.5"/><rect class="t-wave" x="154.0" y="16.9" width="3" height="18.3" rx="1.5"/><rect class="t-wave" x="159.6" y="16.2" width="3" height="19.5" rx="1.5"/><rect class="t-wave" x="165.2" y="17.7" width="3" height="16.6" rx="1.5"/><rect class="t-wave" x="170.8" y="20.9" width="3" height="10.2" rx="1.5"/><rect class="t-wave" x="176.4" y="21.3" width="3" height="9.3" rx="1.5"/><rect class="t-wave" x="182.0" y="18.2" width="3" height="15.6" rx="1.5"/><rect class="t-wave" x="187.6" y="16.7" width="3" height="18.6" rx="1.5"/><rect class="t-wave" x="193.2" y="17.2" width="3" height="17.6" rx="1.5"/><rect class="t-wave" x="198.8" y="19.3" width="3" height="13.3" rx="1.5"/><rect class="t-wave" x="204.4" y="22.2" width="3" height="7.5" rx="1.5"/><rect class="t-wave" x="210.0" y="21.2" width="3" height="9.6" rx="1.5"/><rect class="t-wave" x="215.6" y="19.7" width="3" height="12.6" rx="1.5"/><rect class="t-wave" x="221.2" y="19.5" width="3" height="13.0" rx="1.5"/><rect class="t-wave" x="226.8" y="19.3" width="3" height="13.3" rx="1.5"/><rect class="t-wave" x="232.4" y="20.6" width="3" height="10.8" rx="1.5"/><path class="t-line t-dash t-faint" d="M14 46L14 108"/><path class="t-line t-dash t-faint" d="M42 46L42 108"/><path class="t-line t-dash t-faint" d="M70 46L70 108"/><path class="t-line t-dash t-faint" d="M98 46L98 108"/><path class="t-line t-dash t-faint" d="M126 46L126 108"/><path class="t-line t-dash t-faint" d="M154 46L154 108"/><path class="t-line t-dash t-faint" d="M182 46L182 108"/><path class="t-line t-dash t-faint" d="M210 46L210 108"/><path class="t-line t-dash t-faint" d="M238 46L238 108"/><rect class="t-node" x="14" y="50" width="60" height="14" rx="4"/><rect class="t-lead" x="84" y="50" width="38" height="14" rx="4"/><rect class="t-node" x="132" y="50" width="70" height="14" rx="4"/><rect class="t-lead" x="14" y="70" width="38" height="14" rx="4"/><rect class="t-node" x="62" y="70" width="80" height="14" rx="4"/><rect class="t-node" x="152" y="70" width="50" height="14" rx="4"/><rect class="t-node" x="14" y="90" width="84" height="14" rx="4"/><rect class="t-lead" x="108" y="90" width="44" height="14" rx="4"/><rect class="t-node" x="162" y="90" width="66" height="14" rx="4"/><path class="t-play" d="M126 44L126 110"/><path class="t-arrow t-play-head" d="M120 40L132 40L126 47Z"/></svg></span>
+            <span class="ai-tile-body">
+              <span class="ai-tile-meta"><span class="ai-tile-index">06</span><span class="ai-status">In development</span></span>
+              <span class="ai-tile-title">SourceBoard video app</span>
+              <span class="ai-tile-sub">A local-first desktop app for music-driven clip prep, storyboarding and 4K60 export.</span>
+              <span class="ai-tile-cta"><span class="cta-open">View details</span><span class="cta-close">Hide details</span><span class="cta-arrow" aria-hidden="true"></span></span>
+            </span>
+          </a>
+        </div>
+      </div>
+      <div class="ai-details">
+      <section class="ai-panel" id="personal-ops" aria-labelledby="personal-ops-title" tabindex="-1">
+        <header class="ai-panel-head">
+          <div>
+            <p class="ai-panel-meta"><span class="ai-status">In use</span><span class="ai-panel-count">Project 1 of 6</span></p>
+            <h2 id="personal-ops-title">Personal operations assistant</h2>
+          </div>
+          <button class="ai-close" type="button"><span class="ai-close-text">Close</span><span class="ai-close-x" aria-hidden="true">&times;</span><span class="ai-sr"> Personal operations assistant details</span></button>
+        </header>
+        <div class="ai-panel-text">
+          <div class="ai-goal"><h3>Goal</h3><p>Take personal admin off Joshua&#x27;s plate (calendar, inbox, bills, errands and research) and handle each item as it arrives, without an agent ever acting on his behalf unseen.</p></div>
+          <div class="ai-outcome"><h3>Outcome</h3><p>Admin is handled when it arrives rather than piling up, and it reaches Joshua as a short update with one decision to make. Anything that spends money or speaks for him still waits for his approval.</p></div>
+        </div>
+        <figure class="ai-flow">
+          <figcaption><span>How it is structured</span><span class="ai-legend"><span class="legend-gate">Gate</span> a check that can stop the work</span></figcaption>
 <ol class="flow" aria-label="Personal operations assistant system flow">
   <li class="flow-step flow-trigger flow-step-multi">
     <p class="flow-label">Events</p>
@@ -220,23 +292,23 @@
     </div>
   </li>
 </ol>
-          </figure>
-          <div class="ai-outcome"><h4>Outcome</h4><p>Admin is handled when it arrives rather than piling up, and it reaches Joshua as a short update with one decision to make. Anything that spends money or speaks for him still waits for his approval.</p></div>
+        </figure>
+        <p class="ai-back"><a href="#ai-projects">Back to all projects</a></p>
+      </section>
+      <section class="ai-panel" id="trading-desk" aria-labelledby="trading-desk-title" tabindex="-1">
+        <header class="ai-panel-head">
+          <div>
+            <p class="ai-panel-meta"><span class="ai-status">In use</span><span class="ai-panel-count">Project 2 of 6</span></p>
+            <h2 id="trading-desk-title">Risk-governed trading desk</h2>
+          </div>
+          <button class="ai-close" type="button"><span class="ai-close-text">Close</span><span class="ai-close-x" aria-hidden="true">&times;</span><span class="ai-sr"> Risk-governed trading desk details</span></button>
+        </header>
+        <div class="ai-panel-text">
+          <div class="ai-goal"><h3>Goal</h3><p>Apply AI to work that is high-value and high-risk, where one bad action costs real money. Research, decision, risk control and execution are separate roles with hard limits between them, so no single agent can both decide and act.</p></div>
+          <div class="ai-outcome"><h3>Outcome</h3><p>Every order follows a documented path: signal, research, proposal, risk decision, owner approval, a confirmed fill and a monitored position. The design goal is control, not volume. Routine text work on the research side can run on a local model to hold down cost (see Local AI offload router).</p></div>
         </div>
-      </details>
-      <details class="ai-card" id="trading-desk">
-        <summary>
-          <span class="ai-card-index">02</span>
-          <span class="ai-card-head">
-            <span class="ai-card-title">Risk-governed trading desk</span>
-            <span class="ai-card-sub">A multi-agent desk that manages real-money trading decisions under an independent Risk Agent.</span>
-          </span>
-          <span class="ai-card-status">In use</span>
-        </summary>
-        <div class="ai-card-body">
-          <div class="ai-goal"><h4>Goal</h4><p>Apply AI to work that is high-value and high-risk, where one bad action costs real money. Research, decision, risk control and execution are separate roles with hard limits between them, so no single agent can both decide and act.</p></div>
-          <figure class="ai-flow">
-            <figcaption>How it is structured</figcaption>
+        <figure class="ai-flow">
+          <figcaption><span>How it is structured</span><span class="ai-legend"><span class="legend-gate">Gate</span> a check that can stop the work</span></figcaption>
 <ol class="flow" aria-label="Risk-governed trading desk system flow">
   <li class="flow-step flow-trigger flow-step-multi">
     <p class="flow-label">Events</p>
@@ -292,23 +364,23 @@
     </div>
   </li>
 </ol>
-          </figure>
-          <div class="ai-outcome"><h4>Outcome</h4><p>Every order follows a documented path: signal, research, proposal, risk decision, owner approval, a confirmed fill and a monitored position. The design goal is control, not volume. Routine text work on the research side can run on a local model to hold down cost (see Local AI offload router).</p></div>
+        </figure>
+        <p class="ai-back"><a href="#ai-projects">Back to all projects</a></p>
+      </section>
+      <section class="ai-panel" id="job-search-desk" aria-labelledby="job-search-desk-title" tabindex="-1">
+        <header class="ai-panel-head">
+          <div>
+            <p class="ai-panel-meta"><span class="ai-status">In use</span><span class="ai-panel-count">Project 3 of 6</span></p>
+            <h2 id="job-search-desk-title">Job search campaign desk</h2>
+          </div>
+          <button class="ai-close" type="button"><span class="ai-close-text">Close</span><span class="ai-close-x" aria-hidden="true">&times;</span><span class="ai-sr"> Job search campaign desk details</span></button>
+        </header>
+        <div class="ai-panel-text">
+          <div class="ai-goal"><h3>Goal</h3><p>Run a disciplined search across regional and remote roles while keeping every application truthful, every claim sourced and every submission approved.</p></div>
+          <div class="ai-outcome"><h3>Outcome</h3><p>Each posting moves through discovery, records, materials and review with one owner at each step, so applications go out through a single process, answers come from one source, and Joshua decides what is sent.</p></div>
         </div>
-      </details>
-      <details class="ai-card" id="job-search-desk">
-        <summary>
-          <span class="ai-card-index">03</span>
-          <span class="ai-card-head">
-            <span class="ai-card-title">Job search campaign desk</span>
-            <span class="ai-card-sub">A coordinated search desk: discovery, tracking, truthful materials and an approval gate before any submission.</span>
-          </span>
-          <span class="ai-card-status">In use</span>
-        </summary>
-        <div class="ai-card-body">
-          <div class="ai-goal"><h4>Goal</h4><p>Run a disciplined search across regional and remote roles while keeping every application truthful, every claim sourced and every submission approved.</p></div>
-          <figure class="ai-flow">
-            <figcaption>How it is structured</figcaption>
+        <figure class="ai-flow">
+          <figcaption><span>How it is structured</span><span class="ai-legend"><span class="legend-gate">Gate</span> a check that can stop the work</span></figcaption>
 <ol class="flow" aria-label="Job search campaign desk system flow">
   <li class="flow-step flow-trigger flow-step-multi">
     <p class="flow-label">Events</p>
@@ -356,23 +428,23 @@
     </div>
   </li>
 </ol>
-          </figure>
-          <div class="ai-outcome"><h4>Outcome</h4><p>Each posting moves through discovery, records, materials and review with one owner at each step, so applications go out through a single process, answers come from one source, and Joshua decides what is sent.</p></div>
+        </figure>
+        <p class="ai-back"><a href="#ai-projects">Back to all projects</a></p>
+      </section>
+      <section class="ai-panel" id="foam-design-workflow" aria-labelledby="foam-design-workflow-title" tabindex="-1">
+        <header class="ai-panel-head">
+          <div>
+            <p class="ai-panel-meta"><span class="ai-status">In use</span><span class="ai-panel-count">Project 4 of 6</span></p>
+            <h2 id="foam-design-workflow-title">Foam-packaging design workflow</h2>
+          </div>
+          <button class="ai-close" type="button"><span class="ai-close-text">Close</span><span class="ai-close-x" aria-hidden="true">&times;</span><span class="ai-sr"> Foam-packaging design workflow details</span></button>
+        </header>
+        <div class="ai-panel-text">
+          <div class="ai-goal"><h3>Goal</h3><p>Move each request from the inbox to a manufacturable, documented foam design with no manual hand-offs to chase, while customer data stays confidential and a design engineer stays accountable for every deliverable.</p></div>
+          <div class="ai-outcome"><h3>Outcome</h3><p>Work moves on events, not on a timer: an email or a design change updates the tracker immediately, and the next owner picks it up. Designs are checked for manufacturability and consistency before an engineer signs off. The inbox is read-only, and customer and supplier data stay inside the workflow.</p></div>
         </div>
-      </details>
-      <details class="ai-card" id="foam-design-workflow">
-        <summary>
-          <span class="ai-card-index">04</span>
-          <span class="ai-card-head">
-            <span class="ai-card-title">Foam-packaging design workflow</span>
-            <span class="ai-card-sub">Event-driven design automation for a manufacturer of custom foam packaging and case interiors.</span>
-          </span>
-          <span class="ai-card-status">In use</span>
-        </summary>
-        <div class="ai-card-body">
-          <div class="ai-goal"><h4>Goal</h4><p>Move each request from the inbox to a manufacturable, documented foam design with no manual hand-offs to chase, while customer data stays confidential and a design engineer stays accountable for every deliverable.</p></div>
-          <figure class="ai-flow">
-            <figcaption>How it is structured</figcaption>
+        <figure class="ai-flow">
+          <figcaption><span>How it is structured</span><span class="ai-legend"><span class="legend-gate">Gate</span> a check that can stop the work</span></figcaption>
 <ol class="flow" aria-label="Foam-packaging design workflow system flow">
   <li class="flow-step flow-trigger flow-step-multi">
     <p class="flow-label">Events</p>
@@ -440,23 +512,23 @@
     </div>
   </li>
 </ol>
-          </figure>
-          <div class="ai-outcome"><h4>Outcome</h4><p>Work moves on events, not on a timer: an email or a design change updates the tracker immediately, and the next owner picks it up. Designs are checked for manufacturability and consistency before an engineer signs off. The inbox is read-only, and customer and supplier data stay inside the workflow.</p></div>
+        </figure>
+        <p class="ai-back"><a href="#ai-projects">Back to all projects</a></p>
+      </section>
+      <section class="ai-panel" id="local-ai-offload" aria-labelledby="local-ai-offload-title" tabindex="-1">
+        <header class="ai-panel-head">
+          <div>
+            <p class="ai-panel-meta"><span class="ai-status">Working prototype</span><span class="ai-panel-count">Project 5 of 6</span></p>
+            <h2 id="local-ai-offload-title">Local AI offload router</h2>
+          </div>
+          <button class="ai-close" type="button"><span class="ai-close-text">Close</span><span class="ai-close-x" aria-hidden="true">&times;</span><span class="ai-sr"> Local AI offload router details</span></button>
+        </header>
+        <div class="ai-panel-text">
+          <div class="ai-goal"><h3>Goal</h3><p>Keep large, private or background text jobs out of paid cloud context by running them on a local model, without ever making an agent wait on a machine that is unavailable.</p></div>
+          <div class="ai-outcome"><h3>Outcome</h3><p>A working prototype in active development. The routing rules, power and availability probe, model tiers, cloud fallback and decision log are built; current work is making the handoff dependable enough to run unattended.</p></div>
         </div>
-      </details>
-      <details class="ai-card" id="local-ai-offload">
-        <summary>
-          <span class="ai-card-index">05</span>
-          <span class="ai-card-head">
-            <span class="ai-card-title">Local AI offload router</span>
-            <span class="ai-card-sub">Routes large or batch text work from cloud agents to a local model, with automatic fallback to the cloud.</span>
-          </span>
-          <span class="ai-card-status">Working prototype</span>
-        </summary>
-        <div class="ai-card-body">
-          <div class="ai-goal"><h4>Goal</h4><p>Keep large, private or background text jobs out of paid cloud context by running them on a local model, without ever making an agent wait on a machine that is unavailable.</p></div>
-          <figure class="ai-flow">
-            <figcaption>How it is structured</figcaption>
+        <figure class="ai-flow">
+          <figcaption><span>How it is structured</span><span class="ai-legend"><span class="legend-gate">Gate</span> a check that can stop the work</span></figcaption>
 <ol class="flow" aria-label="Local AI offload router system flow">
   <li class="flow-step flow-trigger">
     <p class="flow-label">Events</p>
@@ -495,23 +567,24 @@
     </div>
   </li>
 </ol>
-          </figure>
-          <div class="ai-outcome"><h4>Outcome</h4><p>A working prototype in active development. The routing rules, power and availability probe, model tiers, cloud fallback and decision log are built; current work is making the handoff dependable enough to run unattended.</p></div>
+        </figure>
+        <p class="ai-back"><a href="#ai-projects">Back to all projects</a></p>
+      </section>
+      <section class="ai-panel" id="sourceboard" aria-labelledby="sourceboard-title" tabindex="-1">
+        <header class="ai-panel-head">
+          <div>
+            <p class="ai-panel-meta"><span class="ai-status">In development</span><span class="ai-panel-count">Project 6 of 6</span></p>
+            <h2 id="sourceboard-title">SourceBoard video app</h2>
+          </div>
+          <button class="ai-close" type="button"><span class="ai-close-text">Close</span><span class="ai-close-x" aria-hidden="true">&times;</span><span class="ai-sr"> SourceBoard video app details</span></button>
+        </header>
+        <div class="ai-panel-text">
+          <div class="ai-goal"><h3>Goal</h3><p>Plan and cut a video to a song on one workstation, from song analysis to a 4K60 master, with no accounts or paid services.</p></div>
+          <div class="ai-outcome"><h3>Outcome</h3><p>The current build covers the full path from song analysis and clip prep to a 4K60 export, running entirely on the local machine.</p></div>
+            <div class="ai-stack"><h3>Stack</h3><p>React and TypeScript front end, FastAPI back end on localhost, librosa for audio analysis and ffmpeg for rendering, with end-to-end tests for clip import, export and sketch generation.</p></div>
         </div>
-      </details>
-      <details class="ai-card" id="sourceboard">
-        <summary>
-          <span class="ai-card-index">06</span>
-          <span class="ai-card-head">
-            <span class="ai-card-title">SourceBoard video app</span>
-            <span class="ai-card-sub">A local-first desktop app for music-driven clip prep, storyboarding and 4K60 export.</span>
-          </span>
-          <span class="ai-card-status">In development</span>
-        </summary>
-        <div class="ai-card-body">
-          <div class="ai-goal"><h4>Goal</h4><p>Plan and cut a music video against a song on one workstation, from song analysis to a 4K60 master, with no accounts or paid services.</p></div>
-          <figure class="ai-flow">
-            <figcaption>How it is structured</figcaption>
+        <figure class="ai-flow">
+          <figcaption><span>How it is structured</span><span class="ai-legend"><span class="legend-gate">Gate</span> a check that can stop the work</span></figcaption>
 <ol class="flow" aria-label="SourceBoard video app system flow">
   <li class="flow-step flow-trigger flow-step-multi">
     <p class="flow-label">Events</p>
@@ -559,11 +632,10 @@
     </div>
   </li>
 </ol>
-          </figure>
-          <div class="ai-outcome"><h4>Outcome</h4><p>The current build covers the full path from song analysis and clip prep to a 4K60 export, running entirely on the local machine.</p></div>
-          <div><h4>Stack</h4><p>React and TypeScript front end, FastAPI back end on localhost, librosa for audio analysis and ffmpeg for rendering, with end-to-end tests for clip import, export and sketch generation.</p></div>
-        </div>
-      </details>
+        </figure>
+        <p class="ai-back"><a href="#ai-projects">Back to all projects</a></p>
+      </section>
+      </div>
     </section>
   </main>
 
